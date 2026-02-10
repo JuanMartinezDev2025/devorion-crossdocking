@@ -1,0 +1,9 @@
+[14-Aug-2024 12:00:34 America/Bogota] PHP Warning:  file_get_contents(http://129.146.161.23/BackEnd_Orion/lista_parte_calidad.php?lista): failed to open stream: HTTP request failed! HTTP/1.0 500 Internal Server Error
+ in /home/logitrac/orion.logitrack.com.co/procesos/lista_calidad.php on line 16
+[14-Aug-2024 12:00:34 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/logitrac/orion.logitrack.com.co/procesos/lista_calidad.php on line 19
+[14-Aug-2024 12:00:48 America/Bogota] PHP Warning:  file_get_contents(http://129.146.161.23/BackEnd_Orion/lista_recepciones.php?lista): failed to open stream: HTTP request failed! HTTP/1.0 500 Internal Server Error
+ in /home/logitrac/orion.logitrack.com.co/procesos/lista_recepciones.php on line 16
+[14-Aug-2024 12:00:48 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/logitrac/orion.logitrack.com.co/procesos/lista_recepciones.php on line 19
+[14-Aug-2024 12:30:51 America/Bogota] PHP Warning:  file_get_contents(http://129.146.161.23/BackEnd_Orion/lista_recepciones.php?lista): failed to open stream: HTTP request failed! HTTP/1.0 500 Internal Server Error
+ in /home/logitrac/orion.logitrack.com.co/procesos/lista_recepciones.php on line 16
+[14-Aug-2024 12:30:51 America/Bogota] PHP Warning:  Invalid argument supplied for foreach() in /home/logitrac/orion.logitrack.com.co/procesos/lista_recepciones.php on line 19

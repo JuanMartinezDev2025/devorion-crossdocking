@@ -1,0 +1,106 @@
+<style>
+    #header-modal h1{
+        font-size: 20px !important;
+        text-align: center;
+    }
+
+
+
+</style>
+
+
+<!-- Modal -->
+<div class="modal fade" id="modal_crear_ruta" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header" id="header-modal">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Crear Ruta</h1>
+            </div>
+            <div class="modal-body">
+                <span id="alertas"></span>
+                <form id="form_crear_ruta">
+                    <div class="row">
+                        <div class="col-md-12">
+
+                            <input type="hidden" id="usuario_vehiculo">
+                            <input type="hidden" id="nombre_vehiculo">
+
+                            <div class="form-group">
+                                <strong>Rutas</strong>
+                                <select id="ruta_pedido" class="form-control">
+                                    <option value="">Seleccione</option>
+                                    <option value="ZONA NORTE">ZONA NORTE</option>
+                                    <option value="ZONA BOSA">ZONA BOSA</option>
+                                    <option value="ZONA CHAPINERO">ZONA CHAPINERO</option>
+                                    <option value="ZONA CHICO">ZONA CHICO</option>
+                                    <option value="ZONA PUENTE ARANDA">ZONA PUENTE ARANDA</option>
+                                    <option value="ZONA SUBA">ZONA SUBA</option>
+                                    <option value="ZONA TUNJUEITO">ZONA TUNJUEITO</option>
+                                    <option value="Ruta8">Ruta Nro 8</option>
+                                    <option value="Ruta9">Ruta Nro 9</option>
+                                    <option value="Ruta10">Ruta Nro 10</option>
+                                    <option value="Ruta11">Ruta Nro 11</option>
+                                    <option value="Ruta12">Ruta Nro 12</option>
+                                    <option value="Ruta13">Ruta Nro 13</option>
+                                    <option value="Ruta14">Ruta Nro 14</option>
+                                    <option value="Ruta15">Ruta Nro 15</option>
+                                    <option value="Ruta16">Ruta Nro 16</option>
+                                    <option value="Ruta17">Ruta Nro 17</option>
+                                    <option value="Ruta18">Ruta Nro 18</option>
+                                    <option value="Ruta19">Ruta Nro 19</option>
+                                    <option value="Ruta20">Ruta Nro 20</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="col-md-12">
+                            <div class="form-group">
+                                <strong>Agencia</strong>
+                                <select id="agencia_ruta" class="form-control" onclick="verificar_agencia(this.value)" required>
+                                    <!-- <option value="">Seleccione</option> -->
+                                    <!-- <option value="Solistica">Solistica</option>
+                                    <option value="TCC">TCC</option>
+                                    <option value="LandFast">LandFast</option>
+                                    <option value="Coordinadora">Coordinadora</option> -->
+                                    <option value="PHAREX">PHAREX</option>
+                                    <!-- <option value="OPENGALD">OPENGALD</option>
+                                    <option value="OPENCELTA">OPENCELTA</option>
+                                    <option value="OPENLOG">OPENLOG</option>
+                                    <option value="OPENPERCOS">OPENPERCOS</option>
+                                    <option value="OPENPHAREX">OPENPHAREX</option> -->
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="col-md-12" id="container_vehiculo">
+                            <div class="form-group">
+                                <strong>Vehiculo</strong>
+                                <span id="lista_vehiculo_ruta"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-12">
+                            <div class="form-group">
+                                <strong>Numero de Sello</strong>
+                                <input type="text" class="form-control" id="num_sello_ruta" required>
+                            </div>
+                        </div>
+
+                        <div class="col-md-12">
+                            <div class="form-group">
+                                <strong>Fecha de Servicio</strong>
+                                <input type="date" class="form-control" id="fecha_servicio_ruta" required>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                <button type="submit" class="btn btn-primary" onclick="crear_ruta()">Crear</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- <script>$('#container_vehiculo').hide();</script> -->

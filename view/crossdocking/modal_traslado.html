@@ -1,0 +1,38 @@
+<div class="modal fade" id="modal_traslado" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-md modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Leer Bultos para Traslado a CEDI</h5>
+        <button type="button" class="btn-close" data-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input type="text" id="codigoBultoTraslado" class="form-control form-control-lg" placeholder="Escanee el código del bulto" autofocus>
+        <div id="resultadoTraslado" class="mt-3"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+document.getElementById('codigoBultoTraslado').addEventListener('keypress', function(event) {
+    if (event.key === 'Enter') {
+        const codigo = this.value.trim();
+        if (!codigo) return;
+
+        $.post('back-end/crossdocking/crossdocking.php', {
+            trasladar_bulto: 'trasladar_bulto',
+            codigo_bulto_t: codigo
+        }, function(response) {
+            const res = JSON.parse(response);
+
+            if (res.success) {
+                $('#resultadoTraslado').prepend(`<div class="alert alert-success">✅ ${res.message}</div>`);
+				tablaPendientes('ETIQUETAS IMPRESAS');
+            } else {
+                $('#resultadoTraslado').prepend(`<div class="alert alert-danger">❌ ${res.message}</div>`);
+            }
+
+            $('#codigoBultoTraslado').val('').focus();
+        });
+    }
+});
+</script>

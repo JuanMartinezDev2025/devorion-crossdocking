@@ -1,0 +1,56 @@
+<!-- Modal -->
+<div class="modal fade" id="modal_caja_fria" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title fs-5" id="exampleModalLabel"> Bulto Caja Fria</h3>
+                <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">X</button>
+            </div>
+            <div class="modal-body">
+
+                <input type="hidden" id="id_bulto">
+
+                <span id="alert_modal_caja_fria"></span>
+
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="form-group">
+
+                            <div>
+                                <strong>Tipo de Caja</strong>
+                                <select class="form-control" id="tipo_caja_fria" onchange="cambio_caja_fria(this.value)">
+                                    <option value="">Seleccione</option>
+                                    <option value="0">Nevera Convencional</option>
+                                    <option value="1">Sistema Ecoflex</option>
+                                </select>
+                            </div>
+
+                            <br>
+
+                            <div id="select_litros_ecoflex" style="display: none;">
+                                <strong>Tipo de Ecoflex</strong>
+                                <select class="form-control" id="tipo_ecoflex">
+                                    <option value="">Seleccione</option>
+                                    <option value="6">6 lts</option>
+                                    <option value="15">15 lts</option>
+                                    <option value="30">30 lts</option>
+                                </select>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+                <a href="#" class="btn btn-secondary" type="button" data-dismiss="modal"><i
+                        class="fas fa-times"></i>Cerrar</a>
+                <a href="#" class="btn btn-primary" type="submit" onclick='insertar_bulto_caja_fria()'><i
+                        class="fas fa-save"></i>Confirmar</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+

@@ -1,0 +1,781 @@
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<style>
+/* Carrusel: botones flotantes, fondo negro, sin cuadro grande */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 40px;
+    height: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.7);
+    border-radius: 50%;
+    opacity: 0.8;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 2;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1) grayscale(1);
+    width: 24px;
+    height: 24px;
+}
+.carousel-control-prev { left: 10px; }
+.carousel-control-next { right: 10px; }
+.carousel-control-prev:focus,
+.carousel-control-next:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #222;
+}
+</style>
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-lg-12 mb-3">
+            <div class="d-flex align-items-center justify-content-between welcome-content">
+                <div class="navbar-breadcrumb">
+                    <h4 class="mb-0">Dashboard - <span id="bodega-name"></span></h4>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Dashboard dinámico por bodega -->
+        <div class="col-lg-12">
+            <div class="card card-block card-stretch card-height">
+                <div class="card-header border-none">
+                    <div class="header-title">
+                        <h4 class="card-title">
+                            <i class="fas fa-chart-bar me-2"></i>Reportes Power BI - <span id="bodega-title"></span>
+                        </h4>
+                    </div>
+                </div>
+                <div class="card-body p-0">
+                    <!-- Iframe para Power BI -->
+                    <div id="powerbi-container" style="min-height: 600px;">
+                        <iframe 
+                            id="powerbi-frame" 
+                            width="100%" 
+                            height="600" 
+                            frameborder="0" 
+                            allowfullscreen="true">
+                        </iframe>
+                    </div>
+                    
+                    <!-- Mensaje cuando no hay dashboard asignado -->
+                    <div id="no-dashboard" class="text-center py-5" style="display: none;">
+                        <i class="fas fa-chart-line fa-5x text-muted mb-3"></i>
+                        <h4 class="text-muted">No hay dashboard asignado</h4>
+                        <p class="text-muted">No se encontró un dashboard de Power BI para su rol y bodega.</p>
+                        <div class="mt-3">
+                            <small class="text-muted">
+                                <strong>Rol:</strong> <span id="debug-role"></span><br>
+                                <strong>Bodega:</strong> <span id="debug-bodega"></span>
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cards adicionales de información -->
+        <div class="col-lg-4">
+            <div class="card card-block card-stretch card-height">
+                <div class="card-header border-none">
+                    <div class="header-title">
+                        <h4 class="card-title">Información de la Bodega</h4>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="text-center">
+                        <div class="bg-primary icon iq-icon-box-2 mx-auto mb-3 rounded" style="width: 60px; height: 60px;">
+                            <i class="fas fa-warehouse text-white" style="line-height: 60px; font-size: 24px;"></i>
+                        </div>
+                        <h5 id="bodega-code" class="mb-2">Bodega</h5>
+                        <p id="bodega-description" class="text-muted">Descripción de la bodega</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card card-block card-stretch card-height">
+                <div class="card-body">
+                    <div class="top-block d-flex align-items-center justify-content-between mb-3">
+                        <h3 class="text-success">Online</h3>
+                        <div class="bg-success icon iq-icon-box-2 mr-2 rounded">
+                            <i class="fas fa-signal"></i>
+                        </div>
+                    </div>
+                    <h4>Estado del Sistema</h4>
+                    <div class="mt-1">
+                        <p class="mb-0">Todas las integraciones activas</p>
+                    </div>
+                    <div class="iq-progress-bar mt-3">
+                        <span class="bg-success" data-percent="100"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card card-block card-stretch card-height">
+                <div class="card-body">
+                    <div class="top-block d-flex align-items-center justify-content-between mb-3">
+                        <h3 class="text-info" id="user-access">Usuario</h3>
+                        <div class="bg-info icon iq-icon-box-2 mr-2 rounded">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <h4>Acceso Autorizado</h4>
+                    <div class="mt-1">
+                        <p class="mb-0" id="user-permissions">Permisos activos</p>
+                    </div>
+                    <div class="iq-progress-bar mt-3">
+                        <span class="bg-info" data-percent="100"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+// Configuración de dashboards por ROL + BODEGA
+const dashboardConfig = {
+    // Super Admin TI - Ve dashboards generales y específicos por bodega
+    'Super Admin TI': {
+        'P001': {
+            name: 'Dashboard TI - Bodega Principal P001',
+            url: '',
+            description: 'Dashboard técnico para P001'
+        },
+        'P002': {
+            name: 'Dashboard TI - Bodega Secundaria P002',
+            url: '',
+            description: 'Dashboard técnico para P002'
+        },
+        'P003': {
+            name: 'Dashboard TI - Bodega Especializada P003',
+            url: '',
+            description: 'Dashboard técnico para P003'
+        },
+        'todos': [
+        {
+            name: 'Dashboard TI - Bodega Principal P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiNzUyZDhmYjQtZjkwOS00NDAxLThmOTMtN2NhMDI2NDJhZWQzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9',
+            description: 'Dashboard técnico para P001'
+        },
+        {
+            name: 'Dashboard TI - Bodega Secundaria P002',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTk0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard técnico para P002'
+        },
+        {
+            name: 'Dashboard TI - Bodega Especializada P003',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTk0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard técnico para P003'
+        }
+    ]
+    },
+    
+    // Super Admin - Ve dashboards administrativos por bodega
+    'Super Admin': {
+        'P001': {
+            name: 'Dashboard Admin - Bodega Principal P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTk0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard administrativo para P001'
+        },
+        'P002': {
+            name: 'Dashboard Admin - Bodega Secundaria P002',
+            url: '',
+            description: 'Dashboard administrativo para P002'
+        },
+        'P003': {
+            name: 'Dashboard Admin - Bodega Especializada P003',
+            url: '',
+            description: 'Dashboard administrativo para P003'
+        },
+        'todos': [
+        {
+            name: 'Dashboard TI - Bodega Principal P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiNzUyZDhmYjQtZjkwOS00NDAxLThmOTMtN2NhMDI2NDJhZWQzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9',
+            description: 'Dashboard técnico para P001'
+        },
+        {
+            name: 'Dashboard TI - Bodega Secundaria P002',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTk0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard técnico para P002'
+        },
+        {
+            name: 'Dashboard TI - Bodega Especializada P003',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTk0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard técnico para P003'
+        }
+    ]
+    },
+    'Super Admin Transporte': {
+        'P001': {
+            name: '',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiOWQzNDE3OTQtODQ3ZC00MjUyLWFkYTUtMDc0MWYzYWI1N2U3IiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9',
+            description: ''
+        },
+        'P002': {
+            name: '',
+            url: '',
+            description: ''
+        },
+        'P003': {
+            name: 'Dashboard Transporte - Bodega P003',
+            url: '',
+            description: 'Dashboard de transporte y logística P003'
+        }
+    },
+    'Super Admin Operaciones': {
+        'P001': {
+            name: '',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiNWZlODdmYmUtZDE4Mi00M2RmLWI3MzAtMGVmY2UxZDhjY2Y2IiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTk0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: ''
+        },
+        'P002': {
+            name: '',
+            url: '',
+            description: ''
+        },
+        'P003': {
+            name: 'Dashboard Operaciones - Bodega P003',
+            url: 'https://pharex.co/tracking/TB_P003_Peds.html',
+            description: 'Dashboard operacional para P003'
+        },
+       'todos': [
+        {
+            name: 'Dashboard TI - Bodega Principal P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiNzUyZDhmYjQtZjkwOS00NDAxLThmOTMtN2NhMDI2NDJhZWQzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9',
+            description: 'Dashboard técnico para P001'
+        },
+        {
+            name: 'Dashboard TI - Bodega Secundaria P002',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTk0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard técnico para P002'
+        },
+        {
+            name: 'Dashboard TI - Bodega Especializada P003',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTk0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard técnico para P003'
+        }
+    ]
+    },
+    'Auxiliar Despacho': {
+        'P001': {
+            name: '',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiOWQzNDE3OTQtODQ3ZC00MjUyLWFkYTUtMDc0MWYzYWI1N2U3IiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9',
+            description: ''
+        },
+        'P002': {
+            name: '',
+            url: '',
+            description: ''
+        },
+        'P003': {
+            name: 'Dashboard Despacho - Bodega P003',
+            url: '',
+            description: 'Dashboard de despacho para P003'
+        }
+    },
+    'Auxiliar  Almacen': {
+        'P001': {
+            name: '',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTk0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: ''
+        },
+        'P002': {
+            name: '',
+            url: '',
+            description: ''
+        },
+        'P003': {
+            name: 'Dashboard Almacén - Bodega P003',
+            url: '',
+            description: 'Dashboard de almacén para P003'
+        }
+    },
+    'Auxiliar  Recepciones': {
+        'P001': {
+            name: '',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiNGJiNmZkYWMtZjljNC00YjFhLWEyNTctYzlkY2I4MWMzYTU3IiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9',
+            description: ''
+        },
+        'P002': {
+            name: '',
+            url: '',
+            description: ''
+        },
+        'P003': {
+            name: 'Dashboard Recepciones - Bodega P003',
+            url: '',
+            description: 'Dashboard de recepciones para P003'
+        }
+    },
+    
+    'Bulto': {
+        'P001': {
+            name: '',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTg0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: ''
+        },
+        'P002': {
+            name: '',
+            url: '',
+            description: ''
+        },
+        'P003': {
+            name: 'Dashboard Bultos - Bodega P003',
+            url: '',
+            description: 'Dashboard básico de bultos para P003'
+        }
+    },
+    'inventario': {
+        'P001': {
+            name: '',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTg0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: ''
+        },
+        'P002': {
+            name: '',
+            url: '',
+            description: ''
+        },
+        'P003': {
+            name: 'Dashboard Inventarios - Bodega P003',
+            url: '',
+            description: 'Dashboard de inventarios para P003'
+        }
+    },
+    'Cliente': {
+        'P001': {
+            name: '',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTg0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: ''
+        },
+        'P002': {
+            name: '',
+            url: '',
+            description: ''
+        },
+        'P003': {
+            name: 'Dashboard Cliente - Bodega P003',
+            url: '',
+            description: 'Dashboard para clientes de P003'
+        }
+    },
+    'integraciones': {
+        'P001': {
+            name: '',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTg0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: ''
+        },
+        'P002': {
+            name: '',
+            url: '',
+            description: ''
+        },
+        'P003': {
+            name: 'Dashboard Integraciones - Bodega P003',
+            url: '',
+            description: 'Dashboard de despacho para P003'
+        }
+    },
+
+    // Auxiliar Almacen - Ve dashboards de almacén
+    'Auxiliar Almacen': {
+        'P001': {
+            name: 'Dashboard Almacén - Bodega P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTk0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard de almacén para P001'
+        },
+        'P002': {
+            name: 'Dashboard Almacén - Bodega P002',
+            url: '',
+            description: 'Dashboard de almacén para P002'
+        },
+        'P003': {
+            name: 'Dashboard Almacén - Bodega P003',
+            url: '',
+            description: 'Dashboard de almacén para P003'
+        }
+    },
+
+    // Auxiliar Recepciones - Ve dashboards de recepciones
+    'Auxiliar Recepciones': {
+        'P001': {
+            name: 'Dashboard Recepciones - Bodega P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTg0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard de recepciones para P001'
+        },
+        'P002': {
+            name: 'Dashboard Recepciones - Bodega P002',
+            url: '',
+            description: 'Dashboard de recepciones para P002'
+        },
+        'P003': {
+            name: 'Dashboard Recepciones - Bodega P003',
+            url: '',
+            description: 'Dashboard de recepciones para P003'
+        }
+    },
+
+    // Analista Operaciones - Ve dashboards analíticos
+    'Analista Operaciones': {
+        'P001': {
+            name: 'Dashboard Analítico - Bodega P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTk0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard analítico para P001'
+        },
+        'P002': {
+            name: 'Dashboard Analítico - Bodega P002',
+            url: '',
+            description: 'Dashboard analítico para P002'
+        },
+        'P003': {
+            name: 'Dashboard Analítico - Bodega P003',
+            url: 'https://pharex.co/tracking/TB_P003_Peds.html',
+            description: 'Dashboard analítico para P003'
+        }
+    },
+
+    // Roles con acceso limitado
+    'Bulto': {
+        'P001': {
+            name: 'Dashboard Bultos - Bodega P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTg0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard básico de bultos para P001'
+        },
+        'P002': {
+            name: 'Dashboard Bultos - Bodega P002',
+            url: '',
+            description: 'Dashboard básico de bultos para P002'
+        },
+        'P003': {
+            name: 'Dashboard Bultos - Bodega P003',
+            url: '',
+            description: 'Dashboard básico de bultos para P003'
+        }
+    },
+
+    'inventario': {
+        'P001': {
+            name: 'Dashboard Inventarios - Bodega P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTg0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard de inventarios para P001'
+        },
+        'P002': {
+            name: 'Dashboard Inventarios - Bodega P002',
+            url: '',
+            description: 'Dashboard de inventarios para P002'
+        },
+        'P003': {
+            name: 'Dashboard Inventarios - Bodega P003',
+            url: '',
+            description: 'Dashboard de inventarios para P003'
+        }
+    },
+
+    'Cliente': {
+        'P001': {
+            name: 'Dashboard Cliente - Bodega P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTg0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard para clientes de P001'
+        },
+        'P002': {
+            name: 'Dashboard Cliente - Bodega P002',
+            url: '',
+            description: 'Dashboard para clientes de P002'
+        },
+        'P003': {
+            name: 'Dashboard Cliente - Bodega P003',
+            url: '',
+            description: 'Dashboard para clientes de P003'
+        }
+    },
+
+    'integraciones': {
+        'P001': {
+            name: 'Dashboard Integraciones - Bodega P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTg0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard de integraciones para P001'
+        },
+        'P002': {
+            name: 'Dashboard Integraciones - Bodega P002',
+            url: '',
+            description: 'Dashboard de integraciones para P002'
+        },
+        'P003': {
+            name: 'Dashboard Integraciones - Bodega P003',
+            url: '',
+            description: 'Dashboard de despacho para P003'
+        }
+    },
+
+    'integraciones_comstik': {
+        'P001': {
+            name: 'Dashboard Cosmétika - Bodega P001',
+            url: 'https://app.powerbi.com/view?r=eyJrIjoiMWVkOGQ1YzUtMjZhYi00ODRiLTg0OTgtNjY1ZWZiNWQ4NzIzIiwidCI6ImFmMDEwOGI3LTY4ZjUtNGVkZC1iMjhlLThhNTZlMDRmYWQzMiJ9&pageName=ac4c92ec84ac64132c07',
+            description: 'Dashboard específico Cosmétika P001'
+        },
+        'P002': {
+            name: 'Dashboard Cosmétika - Bodega P002',
+            url: '',
+            description: 'Dashboard específico Cosmétika P002'
+        },
+        'P003': {
+            name: 'Dashboard Cosmétika - Bodega P003',
+            url: '',
+            description: 'Dashboard específico Cosmétika P003'
+        }
+    }
+};
+
+// Función para obtener el dashboard basado en ROL + BODEGA
+function obtenerDashboardPorRolYBodega(rol, bodega) {
+    console.log(`Buscando dashboard para Rol: "${rol}", Bodega: "${bodega}"`);
+    
+    // Verificar si el rol existe en la configuración
+    if (dashboardConfig[rol]) {
+        console.log(`Rol "${rol}" encontrado en configuración`);
+        
+        // Verificar si la bodega específica existe para ese rol
+        if (dashboardConfig[rol][bodega]) {
+            console.log(`Dashboard específico encontrado para ${rol} + ${bodega}`);
+            return dashboardConfig[rol][bodega];
+        } 
+        // Si no hay bodega específica, intentar con 'todos' para roles administrativos
+        else if (dashboardConfig[rol]['todos']) {
+            console.log(`Dashboard general encontrado para ${rol}`);
+            return dashboardConfig[rol]['todos'];
+        }
+        // Si el rol existe pero no tiene esa bodega específica
+        else {
+            console.warn(`Rol "${rol}" encontrado pero sin configuración para bodega "${bodega}"`);
+            return null;
+        }
+    } else {
+        console.warn(`Rol "${rol}" no encontrado en configuración`);
+        console.log('Roles disponibles:', Object.keys(dashboardConfig));
+        return null;
+    }
+}
+
+// Función para cargar el dashboard según el rol y bodega del usuario
+function cargarDashboard() {
+    console.log("Iniciando carga de dashboard...");
+    
+    $.ajax({
+        url: 'back-end/gestor_usuarios/get_user_session.php',
+        method: 'GET',
+        dataType: 'json',
+        cache: false,
+        success: function(response) {
+            console.log("Respuesta recibida:", response);
+            
+            try {
+                let userData;
+                
+                if (typeof response === 'object' && response !== null) {
+                    userData = response;
+                } else {
+                    throw new Error("Respuesta inválida del servidor");
+                }
+                
+                const rolUsuario = userData.permisos_acceso;
+                const bodegaUsuario = userData.bodega;
+                const nombreUsuario = userData.username;
+                
+                console.log("=== DATOS DEL USUARIO ===");
+                console.log("Rol:", rolUsuario);
+                console.log("Bodega:", bodegaUsuario);
+                console.log("Usuario:", nombreUsuario);
+                console.log("========================");
+                
+                // Validar que tenemos los datos necesarios
+                if (!rolUsuario) {
+                    console.error("No se encontró información de rol en la respuesta");
+                    mostrarError("No se encontró información de rol para el usuario", rolUsuario, bodegaUsuario);
+                    return;
+                }
+                
+                if (!bodegaUsuario) {
+                    console.error("No se encontró información de bodega en la respuesta");
+                    mostrarError("No se encontró información de bodega para el usuario", rolUsuario, bodegaUsuario);
+                    return;
+                }
+                
+                // Actualizar información del usuario en la UI
+                $('#user-access').text(nombreUsuario || 'Usuario');
+                $('#user-permissions').text(rolUsuario || 'Sin permisos');
+                
+                // Obtener configuración del dashboard basado en ROL + BODEGA
+                const dashboardInfo = obtenerDashboardPorRolYBodega(rolUsuario, bodegaUsuario);
+                
+                if (dashboardInfo) {
+                    console.log("Dashboard encontrado:", dashboardInfo);
+                    if (Array.isArray(dashboardInfo)) {
+    let html = `
+    <div id="bodegasCarousel" class="carousel slide mt-4" data-bs-ride="carousel">
+        <div class="carousel-inner">
+    `;
+    dashboardInfo.forEach((dash, idx) => {
+        html += `
+        <div class="carousel-item ${idx === 0 ? 'active' : ''}">
+            <div class="card card-block card-stretch card-height mb-4">
+                <div class="card-header border-none">
+                    <div class="header-title">
+                        <h4 class="card-title">${dash.name}</h4>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <p>${dash.description}</p>
+                    <iframe src="${dash.url}" width="100%" height="600" frameborder="0" allowfullscreen="true"></iframe>
+                </div>
+            </div>
+        </div>
+        `;
+    });
+    html += `
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#bodegasCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#bodegasCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden"></span>
+        </button>
+        <div class="carousel-indicators">
+    `;
+    dashboardInfo.forEach((_, idx) => {
+        html += `
+            <button type="button" data-bs-target="#bodegasCarousel" data-bs-slide-to="${idx}" ${idx === 0 ? 'class="active" aria-current="true"' : ''} aria-label="Slide ${idx + 1}"></button>
+        `;
+    });
+    html += `
+        </div>
+    </div>
+    `;
+    $('#powerbi-container').hide();
+    $('#no-dashboard').hide();
+    $('.col-lg-12').first().append(html);
+    return;
+}
+                    // Actualizar elementos de la UI
+                    $('#bodega-name').text(dashboardInfo.name);
+                    $('#bodega-title').text(dashboardInfo.name);
+                    $('#bodega-code').text(`${rolUsuario} - ${bodegaUsuario.toUpperCase()}`);
+                    $('#bodega-description').text(dashboardInfo.description);
+                    
+                    // Cargar el iframe de Power BI
+                    $('#powerbi-frame').attr('src', dashboardInfo.url);
+                    $('#powerbi-container').show();
+                    $('#no-dashboard').hide();
+                    
+                    console.log("Dashboard cargado exitosamente");
+                    console.log("URL:", dashboardInfo.url);
+                    
+                } else {
+                    console.warn("No se encontró configuración de dashboard");
+                    mostrarError("No hay dashboard configurado para su rol y bodega", rolUsuario, bodegaUsuario);
+                }
+            } catch (error) {
+                console.error('Error al procesar datos del usuario:', error);
+                mostrarError("Error al procesar los datos del usuario: " + error.message, 'Error', 'Error');
+            }
+        },
+        error: function(xhr, status, error) {
+            console.error('Error AJAX:', {
+                status: xhr.status,
+                statusText: xhr.statusText,
+                responseText: xhr.responseText,
+                error: error
+            });
+            
+            let errorMessage = "Error al obtener datos del usuario";
+            if (xhr.status === 404) {
+                errorMessage = "Archivo PHP no encontrado (404)";
+            } else if (xhr.status === 500) {
+                errorMessage = "Error interno del servidor (500)";
+            } else if (xhr.status === 0) {
+                errorMessage = "Error de conexión - verifique XAMPP";
+            }
+            
+            mostrarError(errorMessage, 'Error', 'Error');
+        }
+    });
+}
+
+function mostrarError(mensaje, rol = 'N/A', bodega = 'N/A') {
+    console.error("Mostrando error:", mensaje);
+    
+    $('#bodega-name').text('Error al cargar');
+    $('#bodega-title').text('Dashboard No Disponible');
+    $('#bodega-code').text('ERROR');
+    $('#bodega-description').text(mensaje);
+    
+    // Mostrar información de debug
+    $('#debug-role').text(rol);
+    $('#debug-bodega').text(bodega);
+    
+    $('#powerbi-container').hide();
+    $('#no-dashboard').show();
+}
+
+// Función para debug
+function debugDashboardConfig() {
+    console.log("=== CONFIGURACIÓN DE DASHBOARDS ===");
+    Object.keys(dashboardConfig).forEach(rol => {
+        console.log(`ROL: ${rol}`);
+        Object.keys(dashboardConfig[rol]).forEach(bodega => {
+            console.log(`  - Bodega ${bodega}: ${dashboardConfig[rol][bodega].name}`);
+        });
+        console.log('---');
+    });
+    console.log("==================================");
+}
+
+$(document).ready(function() {
+    // Solo recargar si no existe el flag Y no venimos de un reload manual
+    if (!sessionStorage.getItem('inicio_reloaded')) {
+        sessionStorage.setItem('inicio_reloaded', 'true');
+        setTimeout(() => {
+            location.reload();
+        }, 500);
+        return;
+    }
+
+    // Aquí cargas el dashboard normalmente
+    debugDashboardConfig();
+    setTimeout(() => {
+        cargarDashboard();
+    }, 1000);
+});
+
+// Limpiar el flag solo si el usuario navega fuera de la página de inicio
+window.addEventListener('popstate', function() {
+    sessionStorage.removeItem('inicio_reloaded');
+});
+window.addEventListener('hashchange', function() {
+    sessionStorage.removeItem('inicio_reloaded');
+});
+
+// Función para debug - llamar desde consola si es necesario
+function debugResponse() {
+    $.ajax({
+        url: 'back-end/gestor_usuarios/get_user_session.php',
+        method: 'GET',
+        success: function(response) {
+            console.log("=== DEBUG RESPONSE ===");
+            console.log("Tipo:", typeof response);
+            console.log("Contenido:", response);
+            console.log("Como string:", JSON.stringify(response));
+            console.log("=====================");
+        }
+    });
+}
+</script>

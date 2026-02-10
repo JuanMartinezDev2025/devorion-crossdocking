@@ -1,0 +1,90 @@
+<style>
+    /* .edit-data{
+        display: none;
+    } */
+</style>
+
+
+<div class="modal fade" id="modal_editar" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-md modal-dialog-centered">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h3 class="modal-title fs-4" id="">Editar datos</h3>
+          <button onclick="" type="button" class="btn btn-close" data-dismiss="modal"><i class="ri-close-line" style="font-size: 30px;"></i></button>
+        </div>
+
+        <div class="modal-body">
+            <div class="input-group">
+                <div class="input-group-prepend">
+                    <span class="input-group-text">ID</span>
+                </div>
+                <input type="text" class="form-control" id="editId" disabled>
+            </div>
+            
+            <div class="edit-data">
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                    <span class="input-group-text" id="">Fecha</span>
+                    </div>
+                    <input type="text" id="editFecha" class="form-control">
+                </div>
+
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                        <span class="input-group-text" id="">Cliente</span>
+                    </div>
+                    <input type="text" id="editCliente" class="form-control">
+                    </div>
+
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                    <span class="input-group-text" id="">Solicita</span>
+                    </div>
+                    <input type="text" id="editSolicita" class="form-control">
+                </div>
+
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                    <span class="input-group-text" id="">Destino</span>
+                    </div>
+                    <input type="text" id="editDestino" class="form-control">
+                </div>
+
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                    <span class="input-group-text" id="">Direccion</span>
+                    </div>
+                    <input type="text" id="editDireccion" class="form-control">
+                </div>
+
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                    <span class="input-group-text" id="">Uns. a recoger</span>
+                    </div>
+                    <input type="text" id="editUn_recoger" class="form-control">
+                </div>
+
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                    <span class="input-group-text" id="">UNs. Recibidas</span>
+                    </div>
+                    <input type="text" id="editUn_recibir" class="form-control">
+                </div>
+
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                    <span class="input-group-text" id="">Fecha de entrega</span>
+                    </div>
+                    <input type="text" id="editFecha_entrega" class="form-control">
+                </div>
+            </div>
+        </div>
+
+        <div class="modal-footer">
+            <button onclick="editarDatos()" class="btn btn-success">Actualizar datos</button>
+        </div>
+      </div>
+    </div>
+</div>
+

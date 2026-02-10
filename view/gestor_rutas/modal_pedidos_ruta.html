@@ -1,0 +1,55 @@
+<style>
+    #body-modal{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #header-modal h2{
+        font-size: 20px !important;
+        text-align: center;
+    }
+
+    #table_ped th{
+        text-align: center !important;
+    }
+</style>
+
+
+<!-- Modal -->
+<div class="modal fade" id="modal_pedidos_ruta" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header" id="header-modal">
+                <h2 class="modal-title fs-5" id="exampleModalLabel">Pedidos Asignados Activos</h2>
+            </div>
+            <div class="modal-body" id="body-modal">
+                <div class="row">
+                    <input type="hidden" id="id_pedidos_ruta">
+                    <span id="tabla_pedido_por_rutas">
+                        <table class="table table-striped table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Pedido</th>
+                                    <th>Remesa</th>
+                                    <th>Ruta</th>
+                                    <th>Agencia</th>
+                                    <th>Fecha Insercion</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+
+                            </tbody>
+                        </table>
+                    </span>
+
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                <!-- <button type="submit" class="btn btn-primary" onclick="limpiar_lista_pedidos_rutas()">Limpiar Ruta</button> -->
+            </div>
+        </div>
+    </div>
+</div>

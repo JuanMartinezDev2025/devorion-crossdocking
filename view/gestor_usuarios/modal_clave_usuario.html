@@ -1,0 +1,25 @@
+<!-- Modal -->
+<div class="modal fade" id="modal_clave_usuario" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header" id="header-modal">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Editar Clave</h1>
+            </div>
+            <div class="modal-body">
+                <span id="alertas"></span>
+
+                <input id="id_clave" type="hidden">
+
+                <div class="col-md-12">
+                    <strong>Nueva Clave</strong>
+                    <input class="form-control" type="password" id="nueva_clave">
+                </div>
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                <button type="submit" class="btn btn-primary" onclick="nueva_clave()">Crear</button>
+            </div>
+        </div>
+    </div>
+</div>

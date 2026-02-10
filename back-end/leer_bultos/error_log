@@ -1,0 +1,101 @@
+[15-Sep-2023 16:36:08 America/Bogota] PHP Notice:  Undefined variable: url in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:36:08 America/Bogota] PHP Warning:  file_get_contents(): Filename cannot be empty in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:36:08 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 145
+[15-Sep-2023 16:36:08 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 146
+[15-Sep-2023 16:36:08 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 147
+[15-Sep-2023 16:36:08 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 148
+[15-Sep-2023 16:36:08 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 149
+[15-Sep-2023 16:36:08 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 150
+[15-Sep-2023 16:36:08 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 151
+[15-Sep-2023 16:36:08 America/Bogota] PHP Notice:  Undefined offset: 0 in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16
+[15-Sep-2023 16:36:08 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Undefined variable: url in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:37:45 America/Bogota] PHP Warning:  file_get_contents(): Filename cannot be empty in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 145
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 145
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 146
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 146
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 147
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 147
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 148
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 148
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 149
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 149
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 150
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 150
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 151
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 151
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Undefined offset: 0 in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16
+[15-Sep-2023 16:37:45 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Undefined variable: url in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:38:01 America/Bogota] PHP Warning:  file_get_contents(): Filename cannot be empty in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 145
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 145
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 146
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 146
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 147
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 147
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 148
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 148
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 149
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 149
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 150
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 150
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 151
+[15-Sep-2023 16:38:01 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 151
+[15-Sep-2023 16:38:02 America/Bogota] PHP Notice:  Undefined offset: 0 in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16
+[15-Sep-2023 16:38:02 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Undefined variable: url in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:39:32 America/Bogota] PHP Warning:  file_get_contents(): Filename cannot be empty in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 145
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 145
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 146
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 146
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 147
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 147
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 148
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 148
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 149
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 149
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 150
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 150
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 151
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 151
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Undefined offset: 0 in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16
+[15-Sep-2023 16:39:32 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Undefined variable: url in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:40:12 America/Bogota] PHP Warning:  file_get_contents(): Filename cannot be empty in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 145
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 145
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 146
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 146
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 147
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 147
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 148
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 148
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 149
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 149
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 150
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 150
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 151
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 151
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Undefined offset: 0 in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16
+[15-Sep-2023 16:40:12 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Undefined variable: url in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:40:56 America/Bogota] PHP Warning:  file_get_contents(): Filename cannot be empty in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 141
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 145
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 145
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 146
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 146
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 147
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 147
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 148
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 148
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 149
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 149
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 150
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 150
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 151
+[15-Sep-2023 16:40:56 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 151
+[15-Sep-2023 16:40:57 America/Bogota] PHP Notice:  Undefined offset: 0 in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16
+[15-Sep-2023 16:40:57 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/leer_bultos/leer_bultos.php on line 16

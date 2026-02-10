@@ -1,0 +1,133 @@
+<!-- Logout Modal-->
+<div class="modal fade bd-example-modal-xl" id="detalle_orden" tabindex="-1" role="dialog"
+    aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel"><i class="fas fa-clipboard"></i> Detalle del pedido</h5>
+                <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="id_orden_global">
+                <ul class="nav nav-tabs" id="myTab" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="home-tab" data-toggle="tab" href="#soldoc" role="tab"
+                            aria-controls="home" aria-selected="true">Datos Generales</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="contact-tab" data-toggle="tab" href="#esmat" role="tab"
+                            aria-controls="esmat" aria-selected="false">Traza proceso</a>
+                    </li>
+                </ul>
+                <div class="tab-content" id="myTabContent">
+                    <div class="tab-pane fade show active" id="soldoc" role="tabpanel">
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-bordered" width="100%" style="text-align: center;">
+                                    <tr>
+                                        <th>Codigo Pedido</th>
+                                        <td id="cod_pedido"></td>
+                                    <tr>
+                                        <th>Codigo Guia</th>
+                                        <td id="cod_guia"></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Codigo Cliente</th>
+                                        <td id="cod_cliente"></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Nombre Cliente</th>
+                                        <td id="nom_cliente"></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Direccion</th>
+                                        <td id="direccion"></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Poblacion</th>
+                                        <td id="poblacion"></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Bodega</th>
+                                        <td id="bodega"></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Divicion</th>
+                                        <td id="divicion"></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Fecha Pedido</th>
+                                        <td id="fecha_pedido"></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Valor Declaracion</th>
+                                        <td id="valor_declarado"></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Numero de Cajas</th>
+                                        <td id="num_cajas"></td>
+                                    </tr>
+                                    <tr>
+                                        <td colspan="5" id="obs_vae"></td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="esmat" role="tabpanel" aria-labelledby="contact-tab">
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-bordered" width="100%" style="text-align: center;">
+                                    <thead>
+                                        <tr>
+                                            <th>Fecha Registro</th>
+                                            <td id="fecha_registro"></td>
+                                        </tr>
+                                        <tr>
+                                            <th>Fecha Apertura</th>
+                                            <td id="fecha_apertura"></td>
+                                        </tr>
+                                        <tr>
+                                            <th>Fecha Terminacion</th>
+                                            <td id="fecha_terminacion"></td>
+                                        </tr>
+                                        <tr>
+                                            <th>Fecha Salida</th>
+                                            <td id="fecha_salida"></td>
+                                        </tr>
+                                        <tr>
+                                            <th>Fecha Asignacion</th>
+                                            <td id="fecha_asignacion"></td>
+                                        </tr>
+                                        <tr>
+                                            <th>Fecha Entrega</th>
+                                            <td id="fecha_entrega"></td>
+                                        </tr>
+                                        <tr>
+                                            <th>Observaciones de Entrega</th>
+                                            <td id="obser_entega"></td>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td colspan="4" id="obsesmat"></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#" class="btn btn-secondary" type="button" data-dismiss="modal">
+                    <i class="fas fa-times"></i> Cerrar</a>
+            </div>
+
+        </div>
+    </div>
+</div>

@@ -1,0 +1,91 @@
+<style>
+  .form-section {
+    margin-top: 1rem;
+  }
+  
+  .form-label {
+    font-weight: 600;
+    font-size: 1.2rem;
+  }
+</style>
+
+<div class="modal fade" id="modal_despacho" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h3 class="modal-title fs-4">Lectura de Bultos</h3>
+        <button type="button" class="btn btn-close" data-dismiss="modal" aria-label="Close">
+          <i class="ri-close-line" style="font-size: 30px;"></i>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        
+        <!-- Input para lectura de bultos -->
+        <div class="form-section px-3">
+          <label for="codigoBulto" class="form-label">Escanee o digite el código de bulto</label>
+          <input type="text" class="form-control form-control-lg" id="codigoBulto" placeholder="Ingrese o escanee..." autofocus>
+        </div>
+
+        <!-- Resultado de confirmaciones -->
+        <div id="resultadoDespacho" class="mt-4 px-3"></div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+<script>
+document.getElementById('codigoBulto').addEventListener('keypress', async function(event) {
+    if (event.key === 'Enter') {
+        const codigo = this.value.trim();
+        if (!codigo) return;
+
+        try {
+            // 🔥 Validar el bulto
+            const response = await fetch('back-end/crossdocking/crossdocking.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded'
+                },
+                body: 'codigo_bulto=' + encodeURIComponent(codigo)
+            });
+            const data = await response.json();
+
+            if (data.success) {
+			 $('#resultadoDespacho').prepend(`<div class="alert alert-success">✅ Bulto ${codigo} confirmado correctamente</div>`);
+                 this.value = '';
+
+                // 🔥 Si todos los bultos de ese pedido ya fueron confirmados
+                if (data.pedido_completado) {
+                    const enviar = await fetch('back-end/crossdocking/crossdocking.php', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/x-www-form-urlencoded'
+                        },
+                        body: 'pedido_transporte=' + encodeURIComponent(data.pedido)
+                    });
+                    const resultEnvio = await enviar.json();
+					tablaPendientes('PENDIENTE POR DESPACHAR');
+
+                    if (resultEnvio.success) {
+                        Swal.fire('Pedido finalizado', resultEnvio.message, 'success');
+                    } else {
+                        Swal.fire('Error', resultEnvio.message, 'error');
+                    }
+                }
+            } else {
+			$('#resultadoDespacho').prepend(`<div class="alert alert-danger">❌ ${data.message}: ${codigo}</div>`);
+                
+                this.value = '';
+            }
+        } catch (error) {
+            console.error(error);
+            Swal.fire('Error', 'Error de conexión al validar el bulto', 'error');
+            this.value = '';
+        }
+    }
+});
+
+</script>

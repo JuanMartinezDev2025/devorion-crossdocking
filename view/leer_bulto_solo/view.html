@@ -1,0 +1,103 @@
+<div class="container-fluid">
+   <div class="row">
+
+      <input type="hidden" id="num_bultos" value="0">
+      <input type="hidden" id="id_pedido">
+      <input type="hidden" id="agencia">
+      <input type="hidden" id="pedido">
+
+      <div class="col-lg-12 mb-3">
+         <div class="d-flex align-items-center justify-content-between welcome-content">
+            <div class="navbar-breadcrumb">
+               <h4 class="mb-0"><i class="las la-box"></i> Bultos</h4>
+            </div>
+         </div>
+      </div>
+
+      <div class="col-lg-12">
+         <div class="card">
+            <div class="card-header d-flex justify-content-between">
+
+               <div class="col-md-4">
+                  <div class="form-group">
+                     <input type="search" id="bultocode" class="form-control" autofocus="true" onsearch="verificar_caja_fria()">
+                  </div>
+               </div>
+
+                <div class="col-md-4 mr-auto">
+                  <div class="form-group">
+                     <button class="btn btn-primary" onclick="verificar_caja_fria()">
+                        <i class="ri-add-box-line"></i>
+                     </button>
+                  </div>
+               </div>
+               
+            </div>
+         </div>
+      </div>
+
+      <div class="col-lg-12">
+         <div class="card">
+            <div class="card-header d-flex justify-content-between">
+               <div class="header-title">
+                  <h4 class="card-title"> <i class="las la-list"></i> Leer Bultos</h4>
+               </div>
+            </div>
+            <div class="card-body">
+               <div class="table-responsive">
+
+                  <span id="tabla_pedido_span">
+                     <table class="table table-striped table-bordered">
+                        <thead>
+                           <tr>
+                              <th>Pedido</th>
+                              <th>Remesa</th>
+                              <th>Agencia</th>
+                              <th>Cliente</th>
+                              <th>Direccion</th>
+                              <th>Cajas Sistema</th>
+                              <th>Cajas fisicas</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+
+                        </tbody>
+                     </table>
+                  </span>
+
+               </div>
+            </div>
+         </div>
+      </div>
+
+      <div class="col-lg-12">
+         <div class="card">
+            <div class="card-body">
+               <div class="table-responsive">
+
+                  <span id="tabla_bulto_span">
+                     <table class="table table-striped table-bordered">
+                        <thead>
+                           <tr>
+                              <th>Bulto</th>
+                              <th>Pedido</th>
+                              <th>Numero de Bulto</th>
+                              <th>Total Bulto</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                        </tbody>
+                     </table>
+                  </span>
+
+               </div>
+            </div>
+         </div>
+      </div>
+
+      <span id="cerrar_pedido_span"></span>
+      
+   </div>
+</div>
+
+<script src="js/leer_bulto_solo/leer_bulto_solo.js?n=1"></script>

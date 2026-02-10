@@ -1,0 +1,38 @@
+<div class="container-fluid">
+   <div class="row">
+      <div class="col-lg-12 mb-3">
+         <div class="d-flex align-items-center justify-content-between welcome-content">
+            <div class="navbar-breadcrumb">
+               <h4 class="mb-0"><i class="las la-shipping-fast"></i> Interfaz Solistica</h4>
+            </div>
+         </div>
+      </div>
+      <div class="col-lg-12">
+         <div class="card">
+            <div class="card-header d-flex justify-content-between">
+               <div class="header-title">
+                  <h4 class="card-title"> <i class="las la-list"></i> Listado de Pedidos</h4>
+               </div>
+               <div>
+                  <a href="#" class="button btn btn-primary btn-sm ml-2 button-icon rounded-small" data-toggle="modal" data-target="#confirmar_guia">
+                     <i class="ri-guide-line"></i> Confirmar Guia
+                  </a>
+                  <a href="#" class="button btn btn-primary btn-sm ml-2 button-icon rounded-small">
+                     <i class="las la-calendar"></i> Filtro Fecha
+                  </a>
+               </div>
+            </div>
+            <div class="card-body">
+               <div class="table-responsive">
+                  <span id="tabla_solistica"></span>
+               </div>
+            </div>
+         </div>
+      </div>
+
+   </div>
+   <!-- Page end  -->
+</div>
+
+<script src="js/solistica.js"></script>
+<script>datos_solistica()</script>

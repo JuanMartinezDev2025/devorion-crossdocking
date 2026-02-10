@@ -1,0 +1,836 @@
+[30-Oct-2023 07:33:07 America/Bogota] PHP Warning:  require_once(../../lib/dompdf_nightly/dompdf/autoload.inc.php): failed to open stream: No such file or directory in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 34
+[30-Oct-2023 07:33:07 America/Bogota] PHP Fatal error:  require_once(): Failed opening required '../../lib/dompdf_nightly/dompdf/autoload.inc.php' (include_path='.:/usr/share/php:/opt/alt/php74/usr/share/php:/opt/alt/php74/usr/share/pear') in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 34
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[09-Feb-2024 16:35:35 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[03-Apr-2024 11:14:43 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[03-Apr-2024 11:14:43 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[03-Apr-2024 11:14:43 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[03-Apr-2024 11:14:43 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[23-Apr-2024 15:13:19 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[14-May-2024 16:12:07 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Undefined variable: datos_uso in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[17-Jun-2024 18:59:24 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194
+[03-Jul-2024 14:48:59 America/Bogota] PHP Warning:  file_get_contents(http://129.146.151.238/orion/logitrack.php?guias=8792109): failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+ in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 136
+[03-Jul-2024 14:48:59 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 162
+[03-Jul-2024 14:48:59 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 175
+[03-Jul-2024 14:48:59 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 191
+[03-Jul-2024 14:48:59 America/Bogota] PHP Notice:  Trying to access array offset on value of type null in /home/logitrac/orion.logitrack.com.co/back-end/pdf_despachos/pdf.php on line 194

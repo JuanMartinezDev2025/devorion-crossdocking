@@ -1,0 +1,28 @@
+ `
+<tr>
+    <td>${lin}</td>
+    <td>${data['NIT']}</td>
+    <td>${data['NOMBRE']}</td>
+    <td>${data['NRO_PEDIDO_CTE']}</td>
+    <td>${data['NRO_DOCUMENTO_PEDIDO']}</td>
+    <td>${dia+'-'+mes+'-'+ano}</td>
+    <td>${dia+'-'+mes+'-'+ano}</td>
+    <td>${data['CODIGO_CLIENTE']}</td>
+    <td>${data['NIT_DESTINATARIO']}</td>
+    <td>${data['NOMBRE_DESTINATARIO']}</td>
+    <td>${data['DIRECCION_DESTINATARIO']}</td>
+    <td>${vartel}</td>
+    <td>${pobla}</td>
+    <td>${varvaseg}</td>
+    <td>${data['CODIGO_ARTICULO']}</td>
+    <td>${data['DESCRIPCION_ARTICULO']}</td>
+    <td>${data['CANTIDAD']}</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>${errorp}</td>
+</tr>`;

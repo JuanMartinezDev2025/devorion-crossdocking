@@ -1,0 +1,1 @@
+[08-Aug-2024 11:35:25 America/Bogota] PHP Warning:  mysqli::__construct(): (HY000/1226): User 'logitrac_usuario' has exceeded the 'max_user_connections' resource (current value: 5) in /home/logitrac/orion.logitrack.com.co/config/database.php on line 8

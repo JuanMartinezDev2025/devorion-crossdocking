@@ -1,0 +1,28 @@
+<!-- Modal -->
+<div class="modal fade" id="cerrar_pedido_modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title fs-5" id="exampleModalLabel"> Cerrar pedido</h3>
+                <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">X</button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="id_pedido">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="form-group">
+                            <span id="cerrar_pedido_content"></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+                <a href="#" class="btn btn-secondary" type="button" data-dismiss="modal"><i class="fas fa-times"></i>Cerrar</a>
+                <a href="#" class="btn btn-primary" type="submit" onclick='cerrar_pedido_accion()'><i class="fas fa-save"></i>Confirmar</a>
+            </div>
+
+        </div>
+    </div>
+</div>

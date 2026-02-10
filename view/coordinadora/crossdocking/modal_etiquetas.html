@@ -1,0 +1,153 @@
+<style>
+  .mitad {
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .mitad_cajas {
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .frio {
+    background-color: #d0ebff;
+  }
+
+  .frio.activo {
+    background-color: #339af0;
+    color: white;
+  }
+
+  .seco {
+    background-color: #fff3bf;
+  }
+
+  .seco.activo {
+    background-color: #f59f00;
+    color: white;
+  }
+
+  .caja-opcion {
+    background-color: #f1f3f5;
+  }
+
+  .caja-opcion.activo {
+    background-color: #74c0fc;
+    color: white;
+  }
+
+  .campo-remesa {
+    background-color: #e9ecef;
+    font-size: 2rem;
+    font-weight: bold;
+  }
+
+  .form-section {
+    margin-top: 1rem;
+  }
+
+  .form-label {
+    font-weight: 600;
+    font-size: 1.2rem;
+  }
+</style>
+
+<div class="modal fade" id="modal_bultos" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title fs-4">Ingresar bultos</h3>
+        <button onclick="" type="button" class="btn btn-close" data-dismiss="modal">
+          <i class="ri-close-line" style="font-size: 30px;"></i>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <!-- REMESA -->
+        <div class="container-fluid g-0">
+          <div class="row g-0 align-items-center mb-3" style="font-size: 1rem;">
+            <div class="col-auto pe-3">
+              <strong>Pedido:</strong> <span id="pedido"></span>
+            </div>
+			<div class="col-auto pe-3">
+              <strong>Guia:</strong> <span id="guia"></span>
+            </div>
+            
+            <div class="col-auto">
+              <strong>Total bultos:</strong> <span id="totalBultos">0</span>
+            </div>
+			<div class="col-auto pe-3">
+             
+              <select id="tipoServicioSelect" class="form-control form-control-sm">
+                <option value="DEDICADO">DEDICADO</option>
+                <option value="PAQUETEO">PAQUETEO</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- FRÍO / SECO -->
+        <div class="container-fluid g-0">
+          <div class="row g-0">
+            <div id="frio" class="col-6 mitad frio">FRÍO</div>
+            <div id="seco" class="col-6 mitad seco">SECO</div>
+          </div>
+        </div>
+
+        <!-- CAJAS -->
+        <div class="container-fluid g-0 cajas">
+          <div class="row g-0" id="contenedor-cajas">
+          </div>
+        </div>
+
+        <!-- PESO -->
+        <div class="form-section px-3">
+          <label for="editId" class="form-label">Peso (kg)</label>
+          <input type="text" class="form-control form-control-lg" id="peso" placeholder="Ingrese el peso">
+        </div>
+
+        <!-- BOTONES -->
+        <div class="d-flex justify-content-end px-3 mt-3">
+          <button type="button" onclick="savePeso();" class="btn btn-primary btn-lg me-2">Capturar peso</button>
+          <button type="button" onclick="finalizarGenerarEtiquetas();" class="btn btn-success btn-lg">Finalizar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  const frio = document.getElementById('frio');
+  const seco = document.getElementById('seco');
+
+  frio.addEventListener('click', () => {
+    frio.classList.add('activo');
+    seco.classList.remove('activo');
+	 cargarCajas('2');
+  });
+
+  seco.addEventListener('click', () => {
+    seco.classList.add('activo');
+    frio.classList.remove('activo');
+	 cargarCajas('1');
+  });
+
+  const cajas = document.querySelectorAll('.caja-opcion');
+  cajas.forEach(caja => {
+    caja.addEventListener('click', () => {
+      cajas.forEach(c => c.classList.remove('activo'));
+      caja.classList.add('activo');
+    });
+  });
+</script>

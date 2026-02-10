@@ -1,0 +1,50 @@
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-lg-12 mb-3">
+            <div class="d-flex align-items-center justify-content-between welcome-content">
+                <div class="navbar-breadcrumb">
+                    <h4 class="mb-0"><i class="las la-shipping-fast"></i> Informe de Stock</h4>
+                </div>
+                <div class="">
+                    <a href="https://orion.logitrack.com.co/view/monitores/stock_excel.php" target="_blank" class="button btn btn-success btn-sm ml-2 button-icon rounded-small">
+                        <i class="las la-file"></i> Decargar Excel
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-12">
+            <div class="card" id="filtro">
+                  <div class="card-header d-flex justify-content-between">
+                     <div class="header-title">
+                        <h4 class="card-title"> <i class="las la-list"></i> Listado de lineas de stock</h4>
+                     </div>
+                  </div>
+                  
+                  <div class="card-body">
+                      <div id="resultp"></div>
+                      <div class="table-responsive">
+                        <table id="list_recepciones" class="table table-striped table-bordered" cellspacing="0">
+                           <thead>
+                              <tr>
+                                 <th>Codigo</th>
+                                 <th>Nombre</th>
+                                 <th>Lote</th>
+                                 <th>Bodega</th>
+                                 <th>Cant Percos</th>
+                                 <th>Cant IP6</th>
+                              </tr>
+                           </thead>
+                           <tbody id="lineas">                              
+                           </tbody>
+                        </table>
+                      </div>
+                  </div>
+             </div>
+    
+        </div>
+        
+    </div>
+    <!-- Page end  -->
+ </div>
+ <script src="js/monitores.js"></script>
+ <script>consulta_stock();</script>

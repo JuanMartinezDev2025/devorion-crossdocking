@@ -1,0 +1,77 @@
+<style>
+    /* .edit-data{
+        display: none;
+    } */
+</style>
+
+
+<div class="modal fade" id="modal_agregar" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h3 class="modal-title fs-4" id="">Agregar datos</h3>
+          <button onclick="" type="button" class="btn btn-close" data-dismiss="modal"><i class="ri-close-line" style="font-size: 30px;"></i></button>
+        </div>
+
+        <div class="modal-body">
+            <div class="form-row">
+                <div class="col-md-4 mb-2">
+                  <label for="validationDefault01">Doc Referencia</label>
+                  <input type="number" class="form-control" id="consec" required>
+                </div>
+                <div class="col-md-4 mb-2">
+                  <label for="validationDefault02">Fecha</label>
+                  <input type="text" class="form-control" placeholder="DD/MM/YYYY" id="fecha" required>
+                </div>
+                <div class="col-md-4 mb-2">
+                  <label for="validationDefaultUsername">Cliente</label>
+                  <div class="input-group">
+                    <input type="text" class="form-control" id="cliente" placeholder="" aria-describedby="inputGroupPrepend2" required>
+                  </div>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="col-md-4 mb-3">
+                  <label for="validationDefault03">Solicita</label>
+                  <input type="text" class="form-control" id="solicita" placeholder="" required>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <label for="validationDefault04">Destino</label>
+                  <input type="text" class="form-control" id="destino" placeholder="" required>
+                </div>
+                <div class="col-md-4 mb-3">
+                  <label for="validationDefault05">Direccion</label>
+                  <input type="text" class="form-control" id="direccion" placeholder="" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                  <div class="col-md-12 mb-3">
+                      <label for="validationDefault03">Observaciones</label>
+                      <input type="text" class="form-control" id="observaciones" placeholder="" required>
+                    </div>
+              </div>
+
+              <div class="form-row">
+                  <div class="col-md-4 mb-3">
+                    <label for="validationDefault04">UNs. a recoger</label>
+                    <input type="number" class="form-control" id="unsARecoger" placeholder="" required>
+                  </div>
+                  <div class="col-md-4 mb-3">
+                    <label for="validationDefault05">UNs. Recibidas</label>
+                    <input type="number" class="form-control" id="unsRecibidas" placeholder="" required>
+                  </div>
+                  <div class="col-md-4 mb-3">
+                      <label for="validationDefault05">Fecha de entrega</label>
+                      <input type="date" class="form-control" id="FechaEntrega" placeholder="" required>
+                  </div>
+              </div>
+        </div>
+        <div class="modal-footer">
+            <button class="btn btn-primary" onclick="agregarDatos()" id="sendData" type="submit">Guardar / Imprimir</button>
+        </div>
+      </div>
+    </div>
+</div>
+

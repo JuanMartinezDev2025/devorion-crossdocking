@@ -1,0 +1,170 @@
+[
+    {
+      "cabecera": [
+        {
+          "error": "0",
+          "pdt_lanzar": "52",
+          "en_curso": "168",
+          "finalizados": "53",
+          "expedidos": "0",
+          "anulados": "0"
+        }
+      ],
+      "lineas": [
+        {
+          "cliente": "ISDIN COLOMBIA S.A.S.",
+          "total": 85,
+          "error": "0",
+          "pdt_lanzar": "22",
+          "en_curso": "63",
+          "finalizados": 0,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "200/85"
+        },
+        {
+          "cliente": "PERCOS S.A.",
+          "total": 23,
+          "error": "0",
+          "pdt_lanzar": "8",
+          "en_curso": "13",
+          "finalizados": 2,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "30/632"
+        },
+        {
+          "cliente": "PUIG COLOMBIA S.A.S",
+          "total": 4,
+          "error": "0",
+          "pdt_lanzar": "0",
+          "en_curso": "3",
+          "finalizados": 1,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "38/6"
+        },
+        {
+          "cliente": "SEVEN PHARMA COLOMBIA SAS",
+          "total": 17,
+          "error": "0",
+          "pdt_lanzar": "1",
+          "en_curso": "9",
+          "finalizados": 7,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "5/16"
+        },
+        {
+          "cliente": "SISCOL FARMA SAS",
+          "total": 4,
+          "error": "0",
+          "pdt_lanzar": "0",
+          "en_curso": "0",
+          "finalizados": 4,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "0/10"
+        },
+        {
+          "cliente": "MSN LABS AMERICA SAS",
+          "total": 48,
+          "error": "0",
+          "pdt_lanzar": "16",
+          "en_curso": "3",
+          "finalizados": 28,
+          "expedidos": "0",
+          "anulados": "1",
+          "num_cajas": "204/113"
+        },
+        {
+          "cliente": "PHARMARIS COLOMBIA S A S",
+          "total": 10,
+          "error": "0",
+          "pdt_lanzar": "0",
+          "en_curso": "5",
+          "finalizados": 5,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "26/57"
+        },
+        {
+          "cliente": "BIOSIDUS COLOMBIA S.A.S",
+          "total": 9,
+          "error": "0",
+          "pdt_lanzar": "0",
+          "en_curso": "1",
+          "finalizados": 8,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "7/11"
+        },
+        {
+          "cliente": "GLAM DISTRIBUTION SAS",
+          "total": 3,
+          "error": "0",
+          "pdt_lanzar": "2",
+          "en_curso": "1",
+          "finalizados": 0,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "149/3"
+        },
+        {
+          "cliente": "SERVIER",
+          "total": 72,
+          "error": "0",
+          "pdt_lanzar": "0",
+          "en_curso": "64",
+          "finalizados": 8,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "676/250"
+        },
+        {
+          "cliente": "ARLESS SAS",
+          "total": 4,
+          "error": "0",
+          "pdt_lanzar": "0",
+          "en_curso": "4",
+          "finalizados": 0,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "0/4"
+        },
+        {
+          "cliente": "COLOMPACK S.A.S",
+          "total": 1,
+          "error": "0",
+          "pdt_lanzar": "0",
+          "en_curso": "0",
+          "finalizados": 1,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "3/0"
+        },
+        {
+          "cliente": "COSMETIKA SAS",
+          "total": 12,
+          "error": "0",
+          "pdt_lanzar": "4",
+          "en_curso": "2",
+          "finalizados": 6,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "58/28"
+        },
+        {
+          "cliente": "PHAREX S A CELTA",
+          "total": 4,
+          "error": "0",
+          "pdt_lanzar": "0",
+          "en_curso": "1",
+          "finalizados": 3,
+          "expedidos": "0",
+          "anulados": "0",
+          "num_cajas": "36/3"
+        }
+      ]
+    }
+  ]

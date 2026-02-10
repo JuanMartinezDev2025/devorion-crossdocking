@@ -1,0 +1,47 @@
+<div class="container-fluid">
+   <div class="row">
+
+      <div class="col-lg-12 mb-3">
+         <div class="d-flex align-items-center justify-content-between welcome-content">
+            <div class="navbar-breadcrumb">
+               <h4 class="mb-0"><i class="las la-box"></i> Gestor Reporte Errores Bultos</h4>
+            </div>
+         </div>
+      </div>
+
+      <div class="col-lg-12">
+         <div class="card">
+            <div class="card-header d-flex justify-content-between">
+
+               <div class="col-md-4">
+                  <div class="form-group">
+                     <input type="search" id="bultocode" class="form-control" autofocus="true" onsearch="consul_report_bulto()">
+                  </div>
+               </div>
+
+                <div class="col-md-4 mr-auto">
+                  <div class="form-group">
+                     <button class="btn btn-primary" onclick="consul_report_bulto()">
+                        <i class="ri-add-box-line"></i>
+                        Consultar
+                     </button>
+                  </div>
+               </div>
+               
+            </div>
+               
+            <div class="card-body">
+               <div class="table-responsive">
+
+                  <span id="tabla_report_error">
+                     
+                  </span>
+
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</div>
+
+<script src="js/reporte_error/reporte_error.js"></script>

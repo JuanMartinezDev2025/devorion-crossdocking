@@ -1,0 +1,83 @@
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10 col-md-12">
+            <div class="card shadow" style="border: 1px solid #e3f2fd;">
+                <div class="card-body" style="background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);">
+                    <h3 class="mb-4 text-center" style="color: #1976d2;">Configuración Calificación de Producto</h3>
+
+                    <!-- Mensaje de éxito -->
+                    <div id="msg-success" class="alert d-none" role="alert" style="background-color: #e8f5e8; color: #2e7d32; border: 1px solid #c8e6c9;">
+                        Nueva calificación de producto agregado
+                    </div>
+                    
+                    <!-- Tabla de tipos de producto -->
+                   <div class="table-responsive">
+                    <table class="table table-hover align-middle text-center">
+                     <thead style="background-color: #e3f2fd;">
+                        <tr>
+                            <th style="color: #1976d2; border-color: #bbdefb;">Calificación</th>
+                            <th style="color: #1976d2; border-color: #bbdefb;">Descripción</th>
+                            <th style="color: #1976d2; border-color: #bbdefb;">Color</th>
+                            <th style="color: #1976d2; border-color: #bbdefb;">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-tipos-producto">
+                                <!-- Aquí se renderizan los tipos de producto -->
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <!-- Formulario para agregar nuevo tipo de producto -->
+                    <hr style="border-color: #bbdefb;">
+                        <h5 class="mb-3" style="color: #1976d2;">Agregar Nueva Calificación de Producto</h5>
+                        <form id="form-tipo-producto" class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label" style="color: #1976d2;">Calificación</label>
+                               <select class="form-control" id="calificacion-tipo" required style="border-color: #bbdefb;">
+                                    <option value="SA">Sin atributo</option>
+                                    <option value="MM">Muestra Medica</option>
+                                    <option value="SC">Sin Costo</option>
+                                    <option value="IN">Institucional</option>
+                                    <option value="MR">Muestra de retención.</option>
+                                    <option value="NV">No vendible</option>
+                                    <option value="DE">7000-Demos</option>
+                                    <option value="PM">4040-Prox vencer carga seca  Mindray</option>
+                                    <option value="NS">NO-SAP</option>
+                                    <option value="CF">1002-Cuarto frio Mindray</option>
+                                    <option value="PV">1003-Prox Vencer Cuarto Frio  Mindray</option>
+                                    <option value="MI">4050-Mindray</option>
+                                    <option value="AR">Producto Acondicionado/Reacondicionado</option>
+                                    <option value="CFN">CONTROLADO FNE</option>
+                                    <option value="SO">SALIDA OTROS PAISES</option>
+                                    <option value="EC">Ecommerce</option>
+                                    <option value="ST">1000-Servicio Tecnico</option>
+                                    <option value="OS">Ontime Servier</option>
+                                    <option value="FA">FACTURADO</option>
+                                    <option value="NI">NOVEDAD POR INVENTARIO</option>
+                                    <option value="PC">PLU CAFAM</option>
+                                    <option value="NC">NO CONFORME</option>
+                                    <option value="MK">MARKETING</option>
+                                    <option value="BY">BIURY</option>
+                                    <option value="PCV">PLU CRUZ VERDE</option>
+                                    <option value="PP">PRODUCTO EN PROCESO</option>
+                                    <option value="TE">TESTER</option>
+                                    <option value="VE">VENTA ESPECIAL</option>
+                                    <option value="RS">7003-RESERVA</option>
+                                    <option value="SE">7001-SERVICIO</option>
+                                    <option value="PA">Pendiente de acondicionamiento</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" style="color: #1976d2;">Color</label>
+                                <input type="color" class="form-control form-control-color" id="color-tipo" value="#007bff" title="Elige un color" style="border-color: #bbdefb;">
+                            </div>
+                            <div class="col-12 text-center mt-3">
+                                <button type="submit" class="btn px-5" style="background-color: #1976d2; border-color: #1976d2; color: white;">Agregar</button>
+                            </div>
+                        </form>
+                </div>
+            </div>
+        </div>
+        <script src="/devorion/js/qr_calidad/tipos_productos.js"></script>
+    </div>
+</div>

@@ -1,0 +1,71 @@
+<!-- Modal -->
+<div class="modal fade" id="cerrar_pedido_modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title fs-5" id="exampleModalLabel"> Cerrar pedido</h3>
+                <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">X</button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="id_pedido">
+                <div class="row">
+                    <div class="col-md-12">
+
+                        <div class="form-group">
+
+                            <span id="cerrar_pedido_content"></span>
+
+                            <br>
+
+                            <strong>Agencia</strong>
+                            <select id="cambio_agencia" class="form-control">
+                                <option value="">Seleccione</option>
+                                <option value="Solistica">Solistica</option>
+                                <option value="TCC">TCC</option>
+                                <option value="LandFast">LandFast</option>
+                                <option value="Coordinadora">Coordinadora</option>
+                                <option value="PHAREX">PHAREX</option>
+                                <option value="OPENGALD">OPENGALD</option>
+                                <option value="OPENCELTA">OPENCELTA</option>
+                                <option value="OPENLOG">OPENLOG</option>
+                                <option value="OPENPERCOS">OPENPERCOS</option>
+                                <option value="OPENPHAREX">OPENPHAREX</option>
+                            </select>
+
+                            <br>
+                            
+                            <strong>Valor de la Factura</strong>
+                            <input type="number" class="form-control" id="valor_factura" onchange="calculo_manual()">
+
+                            <br>
+
+                            <strong>Tipo de Ruta</strong>
+                            <select id="locacion_valor_declarado" class="form-control"
+                                onchange="calculo_valor_declarado(this.value)">
+                                <option value="">Seleccione</option>
+                                <option value="bogota">Bogota</option>
+                                <option value="nacional">Nacional</option>
+                                <option value="general">General</option>
+                            </select>
+
+                            <br>
+
+                            <strong>Valor declarado</strong>
+                            <input type="text" id="valor_declarado_cierre_pedido" class="form-control" readonly>
+                            <input type="hidden" id="porcentaje">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <a href="#" class="btn btn-secondary" type="button" data-dismiss="modal"><i
+                        class="fas fa-times"></i>Cerrar</a>
+                <a href="#" class="btn btn-primary" type="submit" onclick='update_cerrar_pedido()'><i
+                        class="fas fa-save"></i>Confirmar</a>
+            </div>
+
+        </div>
+    </div>
+</div>

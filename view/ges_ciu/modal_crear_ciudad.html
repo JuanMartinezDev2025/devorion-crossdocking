@@ -1,0 +1,40 @@
+<!-- Modal -->
+<div class="modal fade" id="crear_cidudad" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Crear Ciudad</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <span id="alertas"></span>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="form-group">
+                            <strong>Dato Real</strong>
+                            <input type="text" class="form-control" id="dato_real" required>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12">
+                        <div class="form-group">
+                            <strong>Dato Cliente</strong>
+                            <input type="text" class="form-control" id="dato_cliente" required>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12">
+                        <div class="form-group">
+                            <strong>Dia</strong>
+                            <input type="number" class="form-control" id="dia" required>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                <button type="submit" class="btn btn-primary" onclick="crear_ciudad()">Crear</button>
+            </div>
+        </div>
+    </div>
+</div>

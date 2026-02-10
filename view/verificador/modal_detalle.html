@@ -1,0 +1,75 @@
+<!-- Modal -->
+<style>
+    .modal-table table{
+        width: 100%;
+    }
+
+    .modal-table table, .modal-table th, .modal-table td{
+        text-align: center;
+        padding: 0.1rem;
+        border: 1px solid #ccc !important;
+        border-collapse: collapse;
+    }
+
+    .select-verificador{
+        border: 1px solid gray;
+        padding: 0.1rem;
+        text-align: center;
+        border-radius: 0.5rem;
+
+    }
+
+    .alert{
+        z-index: 1;
+    }
+</style>
+
+
+
+<div class="modal fade" data-backdrop="false" id="tablaDetalle1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h3 class="modal-title fs-5" id="exampleModalLabel">Detalles</h3>
+          <button type="button" class="btn btn-close" data-dismiss="modal"><i class="ri-close-line" style="font-size: 30px;"></i></button>
+        </div>
+
+        <div class="modal-body">
+    <!---------------ALERT - BOOSTRAP ------------------------->
+            <div id="liveAlertPlaceholder"></div>
+    <!---------------------------------------->
+            <div class="modal-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>Codigo Articulo</th>
+                            <th>Descripcion del articulo</th>
+                            <th>Cantidad</th>
+                            <th>Lote</th>
+                            <th>Bloqueos</th>
+                        </tr>
+                    </thead>
+                    <tbody id="detalle_pedido_body">
+
+                    </tbody>
+                </table>
+            </div>
+           
+        </div>
+    
+    
+        <div class="modal-footer">
+            <button onclick="actualizarDatosTabla()"  id="upd-modal" class="btn btn-success">Actualizar</button>
+        </div>
+
+      
+      
+      </div>
+
+    </div>
+  
+  </div>
+
+ 

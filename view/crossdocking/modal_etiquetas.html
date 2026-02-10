@@ -1,0 +1,402 @@
+<style>
+  .mitad {
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .mitad_cajas {
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .frio {
+    background-color: #d0ebff;
+  }
+
+  .frio.activo {
+    background-color: #339af0;
+    color: white;
+  }
+
+  .seco {
+    background-color: #fff3bf;
+  }
+
+  .seco.activo {
+    background-color: #f59f00;
+    color: white;
+  }
+
+  .caja-opcion {
+    background-color: #f1f3f5;
+  }
+
+  .caja-opcion.activo {
+    background-color: #74c0fc;
+    color: white;
+  }
+
+  .campo-remesa {
+    background-color: #e9ecef;
+    font-size: 2rem;
+    font-weight: bold;
+  }
+
+  .form-section {
+    margin-top: 1rem;
+  }
+
+  .form-label {
+    font-weight: 600;
+    font-size: 1.2rem;
+  }
+  
+</style>
+
+<div class="modal fade" id="modal_bultos" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title fs-4">Ingresar bultos</h3>
+        <button onclick="" type="button" class="btn btn-close" data-dismiss="modal">
+          <i class="ri-close-line" style="font-size: 30px;"></i>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <!-- CAMPOS GENERALES (Pedido, Guía, Total bultos, Tipo de servicio) -->
+        <div class="container-fluid g-0">
+          <div class="row g-0 align-items-center mb-3" style="font-size: 1rem;">
+            <div class="col-auto pe-3">
+              <strong>Pedido:</strong> <span id="pedido"></span>
+            </div>
+            <div class="col-auto pe-3">
+              <strong>Guia:</strong> <span id="guia"></span>
+            </div>
+            <div class="col-auto">
+              <strong>Total bultos:</strong> <span id="totalBultos">0</span>
+            </div>
+        <div class="col-auto pe-3 d-flex align-items-center">
+  <strong>Tipo Servicio:</strong>
+  <select id="tipoServicioSelect" class="form-select form-select-sm ms-5" style="width:auto;">
+    <option value="DEDICADO">DEDICADO</option>
+    <option value="PAQUETEO">PAQUETEO</option>
+  </select>
+</div>
+          </div>
+        </div>
+
+        <!-- TABS PARA ALTERNAR SECCIONES -->
+        <ul class="nav nav-tabs mb-3" id="modalTabs">
+          <li class="nav-item">
+            <a class="nav-link active" id="tab-bultos" href="#" onclick="mostrarSeccion('bultos'); return false;">Ingresar bultos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" id="tab-cajas" href="#" onclick="mostrarSeccion('cajas'); return false;">Registro manual FRÍO/SECO</a>
+          </li>
+        </ul>
+
+        <!-- SECCION INGRESAR BULTOS -->
+        <div id="seccion-bultos">
+          <!-- FRÍO / SECO -->
+          <div class="container-fluid g-0">
+            <div class="row g-0">
+              <div id="frio" class="col-6 mitad frio">FRÍO</div>
+              <div id="seco" class="col-6 mitad seco">SECO</div>
+            </div>
+          </div>
+          <!-- CAJAS -->
+          <div class="container-fluid g-0 cajas">
+            <div class="row g-0" id="contenedor-cajas">
+            </div>
+          </div>
+          <!-- PESO -->
+          <div class="form-section px-3">
+            <label for="editId" class="form-label">Peso (kg)</label>
+            <input type="text" class="form-control form-control-lg" id="peso" placeholder="Ingrese el peso">
+          </div>
+          <!-- BOTONES -->
+          <div class="d-flex justify-content-end px-3 mt-3">
+            <button type="button" onclick="savePeso();" class="btn btn-primary btn-lg me-2">Capturar peso</button>
+            <button type="button" onclick="finalizarGenerarEtiquetas();" class="btn btn-success btn-lg me-2">Finalizar</button>
+          </div>
+        </div>
+
+        <!-- SECCION REGISTRO MANUAL FRÍO/SECO -->
+        <div id="seccion-cajas" style="display:none;">
+          <div class="row mb-3">
+            <div class="col-6">
+              <label class="form-label">Cajas FRÍO</label>
+              <input type="number" class="form-control" id="cajasFrio" min="0" value="0">
+            </div>
+            <div class="col-6">
+              <label class="form-label">Cajas SECO</label>
+              <input type="number" class="form-control" id="cajasSeco" min="0" value="0">
+            </div>
+          </div>
+          <div class="row mb-3">
+            <div class="col-6">
+              <label class="form-label">Cajas totales</label>
+              <input type="number" class="form-control" id="cajasTotales" min="0" value="0">
+            </div>
+            <div class="col-6">
+              <label class="form-label">Peso total (kg)</label>
+              <input type="number" class="form-control" id="pesoTotal" min="0" step="0.01" value="0">
+            </div>
+          </div>
+          <div class="d-flex justify-content-end">
+            <button type="button" onclick="imprimirEtiquetaPDF();" class="btn btn-warning btn-lg me-2">Imprimir etiqueta</button>
+            <button type="button" onclick="saveCajasSimple();" class="btn btn-primary btn-lg">Guardar cajas</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  // Alternar entre secciones
+  function mostrarSeccion(seccion) {
+    document.getElementById('tab-bultos').classList.remove('active');
+    document.getElementById('tab-cajas').classList.remove('active');
+    document.getElementById('seccion-bultos').style.display = 'none';
+    document.getElementById('seccion-cajas').style.display = 'none';
+    if (seccion === 'bultos') {
+      document.getElementById('tab-bultos').classList.add('active');
+      document.getElementById('seccion-bultos').style.display = '';
+    } else {
+      document.getElementById('tab-cajas').classList.add('active');
+      document.getElementById('seccion-cajas').style.display = '';
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    // Inicializa mostrando la sección de bultos
+    mostrarSeccion('bultos');
+
+    // FRÍO/SECO click handlers para sección bultos
+    const frio = document.getElementById('frio');
+    const seco = document.getElementById('seco');
+    frio.addEventListener('click', () => {
+      frio.classList.add('activo');
+      seco.classList.remove('activo');
+      cargarCajas('2');
+    });
+    seco.addEventListener('click', () => {
+      seco.classList.add('activo');
+      frio.classList.remove('activo');
+      cargarCajas('1');
+    });
+    const cajas = document.querySelectorAll('.caja-opcion');
+    cajas.forEach(caja => {
+      caja.addEventListener('click', () => {
+        cajas.forEach(c => c.classList.remove('activo'));
+        caja.classList.add('activo');
+      });
+    });
+  });
+</script>
+<!-- Modal para registro manual de cajas FRÍO/SECO -->
+<div class="modal fade" id="modal_cajas_simple" tabindex="-1" aria-labelledby="modalCajasSimpleLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title fs-4">Registro manual de cajas </h3>
+        <button type="button" class="btn btn-close" data-dismiss="modal">
+          <i class="ri-close-line" style="font-size: 30px;"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <!-- Campos Pedido, Guía, Total bultos y selector tipo servicio -->
+        <div class="container-fluid g-0">
+          <div class="row g-0 align-items-center mb-3" style="font-size: 1rem;">
+            <div class="col-auto pe-3">
+              <strong>Pedido:</strong> <span id="pedido_manual"></span>
+            </div>
+            <div class="col-auto pe-3">
+              <strong>Guia:</strong> <span id="guia_manual"></span>
+            </div>
+            <div class="col-auto">
+              <strong>Total bultos:</strong> <span id="totalBultos_manual">0</span>
+            </div>
+<div class="col-auto pe-3 d-flex align-items-center">
+  <strong>Tipo Servicio:</strong>
+  <select id="tipoServicioSelect" class="form-select form-select-sm ms-5" style="width:auto;">
+    <option value="DEDICADO">DEDICADO</option>
+    <option value="PAQUETEO">PAQUETEO</option>
+  </select>
+</div>
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-12">
+            <label class="form-label">Cajas totales</label>
+            <input type="number" class="form-control" id="cajasTotales" min="0" value="0">
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-6">
+            <label class="form-label">Cajas FRÍO</label>
+            <input type="number" class="form-control" id="cajasFrio" min="0" value="0">
+          </div>
+          <div class="col-6">
+            <label class="form-label">Cajas SECO</label>
+            <input type="number" class="form-control" id="cajasSeco" min="0" value="0">
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-12">
+            <label class="form-label">Peso total (kg)</label>
+            <input type="number" class="form-control" id="pesoTotal" min="0" step="0.01" value="0">
+          </div>
+        </div>
+        <div class="d-flex justify-content-end">
+          <button type="button" onclick="saveCajasSimple();" class="btn btn-primary btn-lg">Guardar cajas</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Minimalista para el modal, SIN tocar el área central FRÍO/SECO */
+/* Minimalista y moderno para el modal, SIN tocar el área central FRÍO/SECO ni las cajas */
+.modal-content {
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.13);
+  border: none;
+  background: #fafdff;
+  transition: box-shadow 0.2s;
+}
+
+.modal-header {
+  background: linear-gradient(90deg, #fafdff 60%, #e7f5ff 100%);
+  border-bottom: 1px solid #e7f5ff;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  padding-top: 1.2rem;
+  padding-bottom: 1.2rem;
+}
+
+.modal-title {
+  font-weight: 700;
+  color: #1971c2;
+  letter-spacing: 0.5px;
+  font-size: 1.5rem;
+}
+
+.btn-close {
+  background: transparent;
+  color: #1971c2;
+  opacity: 0.7;
+  font-size: 1.7rem;
+  transition: opacity 0.2s;
+}
+.btn-close:hover {
+  opacity: 1;
+}
+
+.nav-tabs {
+  border-bottom: 1.5px solid #e7f5ff;
+  margin-bottom: 1.5rem;
+}
+.nav-tabs .nav-link {
+  border: none;
+  color: #7c8ca7;
+  background: transparent;
+  border-radius: 8px 8px 0 0;
+  font-weight: 600;
+  font-size: 1.15rem;
+  padding: 0.7rem 2rem;
+  margin-right: 2px;
+  transition: background 0.2s, color 0.2s;
+}
+.nav-tabs .nav-link.active {
+  color: #1971c2;
+  background: #e7f5ff;
+  border-bottom: 2.5px solid #1971c2;
+}
+
+.row.align-items-center.mb-3 {
+  background: #f1f8fe;
+  border-radius: 10px;
+  padding: 10px 0 10px 10px;
+  margin-bottom: 20px !important;
+  box-shadow: 0 2px 8px rgba(52, 152, 219, 0.07);
+}
+
+.form-label {
+  color: #1971c2;
+  font-weight: 600;
+  font-size: 1.08rem;
+  margin-bottom: 4px;
+  letter-spacing: 0.2px;
+}
+
+.form-control, .form-control-sm {
+  border-radius: 8px;
+  border: 1.5px solid #e7f5ff;
+  background: #fafdff;
+  font-size: 1.08rem;
+  transition: border 0.2s, box-shadow 0.2s;
+  box-shadow: 0 1px 2px rgba(25,113,194,0.03);
+}
+.form-control:focus {
+  border-color: #1971c2;
+  box-shadow: 0 0 0 2px #e7f5ff;
+}
+
+.btn-primary, .btn-success {
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(25,113,194,0.08);
+  border: none;
+  padding-left: 28px;
+  padding-right: 28px;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.btn-primary {
+  background: linear-gradient(90deg, #1971c2 60%, #339af0 100%);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: linear-gradient(90deg, #1864ab 60%, #228be6 100%);
+  box-shadow: 0 4px 16px rgba(25,113,194,0.13);
+}
+.btn-success {
+  background: linear-gradient(90deg, #51cf66 60%, #82d99c 100%);
+  color: #fff;
+}
+.btn-success:hover {
+  background: linear-gradient(90deg, #40c057 60%, #69db7c 100%);
+  box-shadow: 0 4px 16px rgba(40,167,69,0.13);
+}
+
+.form-section {
+  margin-top: 0.7rem;
+}
+.d-flex.justify-content-end {
+  margin-top: 1.5rem;
+}
+
+/* Animación sutil al abrir el modal */
+.modal.fade .modal-dialog {
+  transition: transform 0.25s cubic-bezier(.4,2.08,.55,.44);
+  transform: translateY(40px) scale(0.98);
+}
+.modal.fade.show .modal-dialog {
+  transform: none;
+}
+
+</style>

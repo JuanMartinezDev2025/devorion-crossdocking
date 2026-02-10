@@ -1,0 +1,78 @@
+<!-- Modal -->
+<div class="modal fade" id="insertar_bulto" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title fs-5" id="exampleModalLabel"> Confirmar bulto</h3>
+                <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">X</button>
+            </div>
+            <div class="modal-body">
+
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input type="text" class="form-control" id="bultocode">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <button class="btn btn-success" data-toggle="modal" data-target="#leer_barras">
+                                <i class="ri-qr-scan-2-line"></i>
+                                Leer Codigo de Barras
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <button class="btn btn-primary" onclick="insertar_bulto()">
+                                <i class="ri-add-box-line"></i> 
+                                Insertar bulto
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Logout Modal-->
+<!-- https://logitrackapp.systemsolutions.com.co/lib/js/html5-qrcode.min.js -->
+<script src="https://logitrackapp.systemsolutions.com.co/lib/js/html5-qrcode.min.js"></script>
+<div class="modal fade" id="leer_barras" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel"><i class="fas fa-edit"></i> Leer Codigo QR</h5>
+            </div>
+            <div class="modal-body">
+                <div id="result"></div>
+                <form id="form_leer">
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <div style="width:auto;" id="reader"></div>
+
+                            <script type="text/javascript">
+                                function onScanSuccess(qrCodeMessage) {
+                                    $('#qrcode').val(qrCodeMessage);
+                                    $("#leer_qr").modal("hide");
+                                }
+                                function onScanError(errorMessage) {
+                                    //handle scan error
+                                }
+                                var html5QrcodeScanner = new Html5QrcodeScanner("reader", { fps: 10, qrbox: 250 });
+                                html5QrcodeScanner.render(onScanSuccess, onScanError);
+                            </script>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <a href="#" class="btn btn-secondary" type="button" data-dismiss="modal"><i class="fas fa-times"></i>
+                    Cerrar</a>
+            </div>
+
+        </div>
+    </div>
+</div>

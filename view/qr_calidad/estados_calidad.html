@@ -1,0 +1,67 @@
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10 col-md-12">
+            <div class="card shadow" style="border: 1px solid #e3f2fd;">
+                <div class="card-body" style="background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);">
+                    <h3 class="mb-4 text-center" style="color: #1976d2;">Configuración de Estado de Calidad</h3>
+                    
+                    <!-- Mensaje de éxito -->
+                    <div id="msg-success" class="alert d-none" role="alert" style="background-color: #e8f5e8; color: #2e7d32; border: 1px solid #c8e6c9;">
+                        Nuevo estado agregado
+                    </div>
+                    
+                    <!-- Tabla de estados -->
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle text-center">
+                            <thead style="background-color: #e3f2fd;">
+                                <tr>
+                                    <th style="color: #1976d2; border-color: #bbdefb;">Descripción</th>
+                                    <th style="color: #1976d2; border-color: #bbdefb;">Calificación</th>
+                                    <th style="color: #1976d2; border-color: #bbdefb;">Color</th>
+                                    <th style="color: #1976d2; border-color: #bbdefb;">Acciones</th>
+                                </tr>
+                            </thead>
+                           <tbody id="tabla-estados">
+                                <!-- Aquí se renderizan los estados dinámicamente -->
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <!-- Formulario para agregar nuevo estado -->
+                    <hr style="border-color: #bbdefb;">
+                    <h5 class="mb-3" style="color: #1976d2;">Agregar Nuevo Estado</h5>
+                    <form id="form-estado" class="row g-3">
+                        
+                       <div class="col-md-6">
+                        
+                                <label class="form-label" style="color: #1976d2;">Calificación</label>
+                                <select class="form-control" id="calificacion" required style="border-color: #bbdefb;">
+                                <option value="0000000000">Liberado</option>
+                                <option value="0200000000">Cuarentena</option>
+                                <option value="0300000000">Generada orden de muestreo</option>
+                                <option value="0400000000">Activada orden de muestreo</option>
+                                <option value="0500000000">Muestreo finalizado</option>
+                                <option value="0600000000">En calidad</option>
+                                <option value="0700000000">Rechazado</option>
+                                <option value="0C00000000">Devoluciones en consignacion</option>
+                                <option value="0D00000000">Devoluciones</option>
+                                <option value="0E00000000">Ejecutando revisión devoluciones</option>
+                                <option value="0F00000000">Bloqueado</option>
+                                
+                            </select>
+                        </div>
+                       <div class="col-md-6">
+                            <label class="form-label" style="color: #1976d2;">Color</label>
+                            <input type="color" class="form-control form-control-color" id="color" value="#6f42c1" title="Elige un color" style="border-color: #bbdefb;">
+                        </div>
+                        <div class="col-12 text-center mt-3">
+                            <button type="submit" class="btn px-5" style="background-color: #1976d2; border-color: #1976d2; color: white;">Agregar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <script src="js/qr_calidad/estados_calidad.js"></script>
+    </div>
+</div>
+

@@ -1,0 +1,167 @@
+<!-- Modal -->
+<div class="modal fade" id="confirmar_guia" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title fs-5" id="exampleModalLabel">Confirmar Guia</h3>
+                <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">X</button>
+            </div>
+            <div class="modal-body">
+
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <input type="text" class="form-control" id="qrcode">
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <button class="btn btn-success" data-toggle="modal" data-target="#leer_qr">
+                                <i class="ri-qr-scan-2-line"></i>
+                                Leer Codigo de Barras
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="form-group">
+                            <button class="btn btn-primary" onclick="consulta()">
+                                <i class="ri-add-box-line"></i> 
+                                Consultar Guia
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Logout Modal-->
+<!-- https://logitrackapp.systemsolutions.com.co/lib/js/html5-qrcode.min.js -->
+<script src="https://logitrackapp.systemsolutions.com.co/lib/js/html5-qrcode.min.js"></script>
+<div class="modal fade " id="leer_qr" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel"><i class="fas fa-edit"></i> Leer Codigo QR</h5>
+            </div>
+            <div class="modal-body">
+                <div id="result"></div>
+                <form id="form_leer">
+                    <div class="row">
+                        <div class="col-sm-12">
+                            <div style="width:auto;" id="reader"></div>
+
+                            <script type="text/javascript">
+                                function onScanSuccess(qrCodeMessage) {
+                                    $('#qrcode').val(qrCodeMessage);
+                                    $("#leer_qr").modal("hide");
+                                }
+                                function onScanError(errorMessage) {
+                                    //handle scan error
+                                }
+                                var html5QrcodeScanner = new Html5QrcodeScanner("reader", { fps: 10, qrbox: 250 });
+                                html5QrcodeScanner.render(onScanSuccess, onScanError);
+                            </script>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <a href="#" class="btn btn-secondary" type="button" data-dismiss="modal"><i class="fas fa-times"></i>
+                    Cerrar</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- Logout Modal-->
+<div class="modal fade " id="confirmar" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel"><i class="fas fa-edit"></i> Confirma Guia</h5>
+            </div>
+            <div class="modal-body">
+                <form id="form_confirma">
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <strong>Guia</strong>
+                                <input type="text" id="guia" class="form-control" readonly placeholder="Nro Guia"
+                                    autocomplete="off">
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <strong>Pedido</strong>
+                                <input type="text" id="pedido" class="form-control" readonly placeholder="Nro Pedido"
+                                    autocomplete="off">
+                            </div>
+                        </div>
+                        <div class="col-sm-12">
+                            <div class="form-group">
+                                <strong>Cliente</strong>
+                                <input type="text" id="cliente" class="form-control" readonly
+                                    placeholder="Nombre Cliente" autocomplete="off">
+                                <input type="hidden" id="codigo">
+                                <input type="hidden" id="telefono">
+                            </div>
+                        </div>
+
+                        <div class="col-sm-12">
+                            <div class="form-group">
+                                <strong>Direccion</strong>
+                                <input type="text" id="direccion" class="form-control" readonly
+                                    placeholder="Direccion Cliente" autocomplete="off">
+                            </div>
+                        </div>
+
+                        <div class="col-sm-12">
+                            <div class="form-group">
+                                <strong>Poblacion</strong>
+                                <input type="text" id="poblacion" class="form-control" placeholder="Direccion Cliente"
+                                    autocomplete="off">
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <strong># Cajas Secas</strong>
+                                <input type="text" id="caja_seca" class="form-control" 
+                                    placeholder="Cajas Secas" autocomplete="off">
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <strong># Cajas Frias</strong>
+                                <input type="text" id="caja_fria" class="form-control" 
+                                    placeholder="Cajas Frias" autocomplete="off">
+                            </div>
+                        </div>
+
+                        <div class="col-sm-12">
+                            <div class="form-group">
+                                <strong>Observaciones</strong>
+                                <input type="text" id="obs" class="form-control" placeholder="Observaciones"
+                                    autocomplete="off">
+                            </div>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <a href="#" class="btn btn-secondary" type="button" data-dismiss="modal"><i class="fas fa-times"></i>
+                    Cerrar</a>
+                <a id='boton' href="#" onclick='registrar("solistica")' class="btn btn-primary"> <i class="fas fa-save"></i>
+                    Confirmar</a>
+            </div>
+
+        </div>
+    </div>
+</div>

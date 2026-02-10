@@ -1,0 +1,179 @@
+<style>
+  .opcion-carga {
+    margin-bottom: 1rem;
+  }
+  .opcion-carga .btn {
+    margin-right: 10px;
+  }
+  .formulario-carga,
+  .formulario-manual {
+    display: none;
+  }
+  .formulario-carga.active,
+  .formulario-manual.active {
+    display: block;
+  }
+</style>
+
+<div class="modal fade" id="modal_agregar" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title fs-4">Nuevos pedidos</h3>
+        <button type="button" class="btn btn-close" data-dismiss="modal">
+          <i class="ri-close-line" style="font-size: 30px;"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="opcion-carga">
+          <button type="button" class="btn btn-outline-primary" onclick="mostrarOpcion('archivo')">Cargar archivo Excel</button>
+          <button type="button" class="btn btn-outline-secondary" onclick="mostrarOpcion('manual')">Ingreso manual</button>
+        </div>
+        <div id="mensaje"></div>
+        <!-- Formulario para cargar archivo Excel -->
+        <form id="formulario-carga" class="formulario-carga card p-4 shadow-sm active">
+          <div class="mb-3">
+            <label for="archivo_excel" class="form-label">Selecciona el archivo Excel</label>
+            <input type="file" class="form-control" id="archivo_excel" name="archivo_excel" required accept=".xlsx">
+          </div>
+          <button type="button" onclick="save();" class="btn btn-primary">Cargar Pedidos</button>
+        </form>
+        <!-- Formulario para ingreso manual -->
+        <form id="formulario-manual" class="formulario-manual card p-4 shadow-sm">
+       <div class="mb-3">
+  <label for="fe_creac" class="form-label">Fecha creación</label>
+  <input type="date" class="form-control" id="fe_creac" name="fe_creac" required>
+</div>
+<div class="mb-3">
+  <label for="corte" class="form-label">Corte</label>
+  <input type="number" class="form-control" id="corte" name="corte" required>
+</div>
+<div class="mb-3">
+  <label for="hora" class="form-label">Hora</label>
+  <input type="text" class="form-control" id="hora" name="hora" maxlength="100" required placeholder="Ej: 8:17:05 AM">
+</div>
+<div class="mb-3">
+  <label for="doc_comer" class="form-label">Doc. Comercial</label>
+  <input type="number" class="form-control" id="doc_comer" name="doc_comer" maxlength="50" required>
+</div>
+<div class="mb-3">
+  <label for="cedi" class="form-label">CEDI</label>
+  <input type="text" class="form-control" id="cedi" name="cedi" maxlength="255">
+</div>
+<div class="mb-3">
+  <label for="division" class="form-label">División</label>
+  <input type="number" class="form-control" id="division" name="division" maxlength="50">
+</div>
+<div class="mb-3">
+  <label for="clase" class="form-label">Clase</label>
+  <input type="text" class="form-control" id="clase" name="clase" maxlength="50">
+</div>
+<div class="mb-3">
+  <label for="no_ped_cliente" class="form-label">No. Pedido Cliente</label>
+  <input type="text" class="form-control" id="no_ped_cliente" name="no_ped_cliente" maxlength="100">
+</div>
+<div class="mb-3">
+  <label for="ship_to" class="form-label">Ship To</label>
+  <input type="text" class="form-control" id="ship_to" name="ship_to" maxlength="50">
+</div>
+<div class="mb-3">
+  <label for="cliente" class="form-label">Cliente</label>
+  <input type="text" class="form-control" id="cliente" name="cliente" maxlength="255">
+</div>
+<div class="mb-3">
+  <label for="direccion" class="form-label">Dirección</label>
+  <input type="text" class="form-control" id="direccion" name="direccion" maxlength="255">
+</div>
+<div class="mb-3">
+  <label for="ciudad_destino" class="form-label">Ciudad destino</label>
+  <input type="text" class="form-control" id="ciudad_destino" name="ciudad_destino" maxlength="100">
+</div>
+<div class="mb-3">
+  <label for="zona" class="form-label">Zona</label>
+  <input type="text" class="form-control" id="zona" name="zona" maxlength="100">
+</div>
+<div class="mb-3">
+  <label for="picking" class="form-label">Picking</label>
+  <input type="text" class="form-control" id="picking" name="picking" maxlength="50">
+</div>
+<div class="mb-3">
+  <label for="unidades" class="form-label">Unidades</label>
+  <input type="number" class="form-control" id="unidades" name="unidades" required>
+</div>
+<div class="mb-3">
+  <label for="total_vd" class="form-label">Total VD</label>
+  <input type="text" class="form-control" id="total_vd" name="total_vd" maxlength="100" required>
+</div>
+
+<div class="mb-3">
+  <label for="canal" class="form-label">Canal</label>
+  <input type="text" class="form-control" id="canal" name="canal" maxlength="50">
+</div>
+<div class="mb-3">
+  <label for="codigo_division" class="form-label">Código división</label>
+  <input type="text" class="form-control" id="codigo_division" name="codigo_division" maxlength="10">
+</div>
+          <button type="button" onclick="saveManual();" class="btn btn-primary">Guardar Pedido</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function mostrarOpcion(opcion) {
+  document.getElementById('formulario-carga').classList.remove('active');
+  document.getElementById('formulario-manual').classList.remove('active');
+  if (opcion === 'archivo') {
+    document.getElementById('formulario-carga').classList.add('active');
+  } else {
+    document.getElementById('formulario-manual').classList.add('active');
+  }
+}
+document.addEventListener('DOMContentLoaded', function() {
+  // Asignar fecha y hora actual al abrir el modal
+  const now = new Date();
+  document.getElementById('fe_creac').value = now.toISOString().slice(0,10);
+
+  // Formato hora actual en AM/PM con segundos
+  let hours = now.getHours();
+  let minutes = now.getMinutes();
+  let seconds = now.getSeconds();
+  let ampm = hours >= 12 ? 'PM' : 'AM';
+  hours = hours % 12 || 12;
+  const horaActual = `${hours}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')} ${ampm}`;
+  document.getElementById('hora').value = horaActual;
+
+  asignarCorte();
+
+  // Actualizar corte al cambiar la hora
+  document.getElementById('hora').addEventListener('input', asignarCorte);
+});
+
+function asignarCorte() {
+  const horaInput = document.getElementById('hora').value.trim();
+  let corte = 1;
+
+  // Expresión regular para hh:mm:ss AM/PM
+  const match = horaInput.match(/^(\d{1,2}):(\d{2}):(\d{2})\s*(AM|PM)$/i);
+  if (match) {
+    let h = parseInt(match[1]);
+    let m = parseInt(match[2]);
+    // let s = parseInt(match[3]); // Si necesitas los segundos para algo extra
+    let ampm = match[4].toUpperCase();
+    if (ampm === 'PM' && h !== 12) h += 12;
+    if (ampm === 'AM' && h === 12) h = 0;
+    const minutos = h * 60 + m;
+
+    if (minutos >= 480 && minutos < 600) corte = 1;        // 8:00 - 10:00
+    else if (minutos >= 600 && minutos < 750) corte = 2;   // 10:00 - 12:30
+    else if (minutos >= 750 && minutos < 930) corte = 3;   // 12:30 - 15:30
+    else if (minutos >= 960 && minutos < 1080) corte = 4;  // 16:00 - 18:00
+    else corte = 1; // Por defecto
+  } else {
+    // Si no coincide el formato, corte por defecto
+    corte = 1;
+  }
+  document.getElementById('corte').value = corte;
+}
+</script>

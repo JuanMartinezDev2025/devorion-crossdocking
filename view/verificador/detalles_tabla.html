@@ -1,0 +1,77 @@
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.15.3/xlsx.full.min.js"></script>
+
+<style>
+    #list_pedidos{
+        text-align: center;
+    }
+
+
+</style>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-lg-12 mb-3">
+            <div class="d-flex align-items-center justify-content-between welcome-content">
+                <div class="navbar-breadcrumb">
+                    <h4 class="mb-0"><i class="ri-file-excel-2-line"></i> Confirmacion de pedido</h4>
+                </div>
+
+                <div class="">
+                    <button class="btn btn-primary" onclick="reseteo()" id="confirmarTodos" data-toggle="modal" data-target="#modalConfirmarTodos">Confirmar todos</button>
+					<button class="btn btn-danger" onclick="eliminaSeleccion()" id="elimina">Elimina Seleccion</button>
+                </div>
+            </div>
+        </div>
+<input type="hidden" id="datocliente" value="<?php echo $dato;?>">
+        <div class="col-lg-12">
+            <div class="card" id="resultado">
+
+                <div class="card-body">
+                    <div id="result"></div>
+                    <div id="liveAlertPlaceholder"></div>
+                    <hr>
+                    <div class="table-responsive" id="datos_tabla">
+                        <table id="list_pedidos" class="table table-striped table-bordered" cellspacing="0" style="font-size: 11px;">
+                           <thead>
+                              <tr>
+                                <th><a href="#" id="toggleButton" onclick='checkFunAll()'> <input type="checkbox"></a></th>
+                                <th>ID</th>
+                                <th>CODIGO CLIENTE</th>
+                                <th>PEDIDO</th>
+                                <th>NOMBRE DESTINATARIO</th>
+                                <th>FECHA PEDIDO</th>
+                                <th>DIRECCION DESTINATARIO</th>
+                                <th>CIUDAD DESTINATARIO</th>
+                                <th>OBSERVACIONES</th>
+                                <th colspan="2">ACCIONES</th>
+                              </tr>
+                           </thead>
+                           <tbody id="lineas">                              
+                           </tbody>
+                        </table>
+                    </div>
+ 
+                    <div id="liveCustomAlertPlaceholder"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Redirección con Botón</title>
+    </head>
+    <body>
+        <button class="btn btn-success" id="gg"onclick='iniciarEventos()'>cargar nuevo pedido</button>  
+    </body>
+    </html>
+</div>
+
+<script src="./js/verificador/view.js"></script>
+<script>
+	let cli = $("#datocliente").val();
+	console.log(cli)
+    estructuraTabla(cli);
+ 
+</script>
+

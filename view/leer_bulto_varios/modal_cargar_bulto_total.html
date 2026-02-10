@@ -1,0 +1,31 @@
+<!-- Modal -->
+<div class="modal fade" id="cargar_bulto_total" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-md">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title fs-5" id="exampleModalLabel"> Cargar Total de Bultos</h3>
+                <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">X</button>
+            </div>
+            
+            <div class="modal-body">
+                <input type="hidden" id="id_pedido">
+                <div class="row">
+
+                    <div class="col-md-12">
+                        <div class="form-group">
+                            <strong>Numero de cajas fisicas</strong>
+                            <input type="number" class="form-control" id="num_fisicas">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <a href="#" class="btn btn-secondary btn-sm" type="button" data-dismiss="modal"><i class="fas fa-times"></i>Cerrar</a>
+                <a href="#" class="btn btn-primary btn-sm" type="submit" onclick='cambiar_estado_pedido()'><i class="fas fa-save"></i>Confirmar</a>
+            </div>
+
+        </div>
+    </div>
+</div>

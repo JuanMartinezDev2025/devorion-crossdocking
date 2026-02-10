@@ -1,0 +1,32 @@
+<style>
+    /* .edit-data{
+        display: none;
+    } */
+</style>
+
+
+<div class="modal fade" id="modal_agregar" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h3 class="modal-title fs-4" id="">Nuevos pedidos</h3>
+          <button onclick="" type="button" class="btn btn-close" data-dismiss="modal"><i class="ri-close-line" style="font-size: 30px;"></i></button>
+        </div>
+
+        <div class="modal-body">
+		 <div id="mensaje"></div>
+             <form id="formulario-carga" class="card p-4 shadow-sm">
+			  <div class="mb-3">
+				<label for="archivo_excel" class="form-label">Selecciona el archivo Excel</label>
+				<input type="file" class="form-control" id="archivo_excel" name="archivo_excel" required accept=".xlsx">
+				
+			  </div>
+			  <button type="button" onclick="save();" class="btn btn-primary">Cargar Pedidos</button>
+			</form>
+        </div>
+       
+      </div>
+    </div>
+</div>
+

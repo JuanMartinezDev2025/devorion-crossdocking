@@ -1,0 +1,108 @@
+<!-- Modal -->
+<style>
+    .modal-table table{
+        width: 100%;
+    }
+
+    .modal-table table, .modal-table th, .modal-table td{
+        text-align: center;
+        padding: 10px;
+        border: 2px solid black;
+        border-collapse: collapse;
+    }
+
+    .date_modal{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .options_modal{
+        display: flex;
+        flex: wrap;
+    }
+
+    .options_modal button{
+        margin: 0.3em;
+    }
+
+    #form-data{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #conf-btn{
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .btn-conf{
+        text-align: center;
+    }
+
+    #form-data label, #form-data input{
+        margin: 0.5em;
+    }
+
+    #date_id, #form-data, #conf-btn {
+    transition: all 0.5s;
+    }
+
+    .mostrar {
+    animation: fadeIn 0.5s;
+    }
+
+    .ocultar {
+    animation: fadeOut 0.5s;
+    }
+
+</style>
+
+<div class="modal fade" id="modal_confirmar" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-sm modal-dialog-centered">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h3 class="modal-title fs-4" id="">Confirmacion</h3>
+          <button onclick="resetModal()" type="button" class="btn btn-close" data-dismiss="modal"><i class="ri-close-line" style="font-size: 30px;"></i></button>
+        </div>
+
+        <div class="modal-body">
+            <!----------  Seccion inicial  -------------------->
+            <div class="date_modal" id="date_id">
+                <label for="">¿Tiene cita?</label>
+                <div class="options_modal">
+                    <button class="btn btn-success" onclick="mostrarData()">SI</button>
+                    <button class="btn btn-danger" onclick="confirmarCita() ">NO</button>
+                </div>
+            </div>
+
+            <!----------  Agendamiento de cita  -------------------->
+            <div class="form-group" id="form-data" style="display: none">
+                <label>Fecha de la cita</label>
+                <input type="date" name="" class="form-control" id="">
+                <label>Hora de la cita</label>
+                <input type="time" name="" class="form-control" id="">
+                <div class="btn-conf">
+                    <button onclick="enviarDatosConfirmar()" id="agendamiento_cita" class="btn btn-success" data-dismiss="modal">Confirmar</button>
+                </div>
+            </div>
+
+            <!----------  Ya tiene una cita agendada  -------------------->
+            <div class="form-group" id="conf-btn" style="display: none">
+                <button onclick="enviarStatus()" class="btn btn-success" data-dismiss="modal">Confirmar</button>
+            </div>
+        </div>
+
+        <div class="modal-footer">
+        </div>
+      </div>
+    </div>
+</div>
+

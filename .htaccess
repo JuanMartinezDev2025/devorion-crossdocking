@@ -1,0 +1,20 @@
+# Prevenir cache para archivos PHP, JSON y JS
+<FilesMatch "\.(php|json|js)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate, max-age=0"
+    Header set Pragma "no-cache"
+    Header set Expires "Thu, 01 Jan 1970 00:00:00 GMT"
+</FilesMatch>
+
+# Prevenir cache específicamente para archivos de sesión
+<FilesMatch "(get_user_session|check-login|gestor_usuarios)\.php$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate, max-age=0, no-transform"
+    Header set Pragma "no-cache"
+    Header set Expires "Thu, 01 Jan 1970 00:00:00 GMT"
+</FilesMatch>
+
+# Prevenir cache para archivos JavaScript específicos
+<FilesMatch "(login|gestor_usuarios)\.js$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate, max-age=0"
+    Header set Pragma "no-cache"
+    Header set Expires "Thu, 01 Jan 1970 00:00:00 GMT"
+</FilesMatch>

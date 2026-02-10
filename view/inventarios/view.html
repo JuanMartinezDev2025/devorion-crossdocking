@@ -1,0 +1,71 @@
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-lg-12 mb-3">
+            <div class="d-flex align-items-center justify-content-between welcome-content">
+                <div class="navbar-breadcrumb">
+                    <h4 class="mb-0"><i class="las la-shipping-fast"></i> Tomas de Inventarios</h4>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-12">
+            <div class="card">
+                <div class="card-body">
+                    <div id="result"></div>
+                    <div class="row">
+
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <strong>Codigo Inventario</strong>
+                                <input type="text" class="form-control" id="cod_inventario" placeholder="Codigo de Inventario">
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 p-4">
+                            <div class="form-group">
+                                <button class="btn btn-primary" onclick="consul_inventario()">Buscar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-12">
+            <div class="card">
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <button class="btn btn-sm btn-warning my-2" data-toggle="modal" data-target="#modal_asignar">Asignar</button>
+                        <span id="container_invent_final">
+                            <button class="btn btn-sm btn-success mx-1">Finalizar</button>
+                        </span>
+                        <span id="container_tabla_lista"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/inventarios/inventarios.js?n=1"></script>
+<script>lista_usuario_asignar()</script>
+<script>$('#container_invent_final').hide();</script>
+<!-- <script>
+    $('#container_tabla_pedidos').hide();
+    $('#integrar_boton').hide();
+
+    //Pasar la fecha
+    var fecha = new Date(); //Fecha actual
+    var mes = fecha.getMonth() + 1; //obteniendo mes
+    var dia = fecha.getDate(); //obteniendo dia
+    var ano = fecha.getFullYear(); //obteniendo a単o
+    if (dia < 10)
+        dia = '0' + dia; //agrega cero si el menor de 10
+    if (mes < 10)
+        mes = '0' + mes //agrega cero si el menor de 10 f_exp_mat
+    var anoa = ano - 1;
+    //document.getElementById('mes').value=mes;
+
+    document.getElementById('fecha_ini').value = ano + "-" + mes + "-" + dia;
+    document.getElementById('fecha_fin').value = ano + "-" + mes + "-" + dia;
+
+</script> -->

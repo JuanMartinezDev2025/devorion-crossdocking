@@ -1,0 +1,542 @@
+<!-- Modal -->
+<style>
+    .modal-content {
+    background: linear-gradient(135deg, #e3f0ff 0%, #b3cfff 100%);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+    border: none;
+}
+
+/* Encabezado oscuro con azul */
+.modal-header.bg-dark {
+    background: #2563eb !important;
+    color: #fff !important;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    border-bottom: 2px solid #b3cfff;
+}
+
+/* Botón de cerrar */
+.btn-close-white {
+    filter: invert(1);
+}
+
+/* Pie de modal */
+.modal-footer.bg-light {
+    background: #e3f0ff !important;
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+    border-top: 2px solid #b3cfff;
+}
+
+/* Títulos y separadores */
+.card-header.bg-dark {
+    background: #2563eb !important;
+    color: #fff !important;
+    border-radius: 8px;
+    border-bottom: 2px solid #b3cfff;
+}
+</style>
+<!-- Incluye jQuery primero -->
+<script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+<!-- Incluye DataTables JS y CSS -->
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.7/css/jquery.dataTables.min.css">
+<script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+<!-- Tu script -->
+
+
+<!-- Modal -->
+<div class="modal fade" id="modal_crear_usuario" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-white">
+                <h1 class="modal-title fs-5 text-white fw-bold" id="exampleModalLabel">
+                    <i class="fas fa-user-plus me-2"></i>Crear Usuario
+                </h1>
+                <button type="button" class="btn-close btn-close-white" data-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <span id="alertas"></span>
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group mb-3">
+                            <strong>Usuario</strong>
+                            <input class="form-control" type="text" id="usuario_crear">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group mb-3">
+                            <strong>Clave</strong>
+                            <input class="form-control" type="password" id="password_crear">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group mb-3">
+                            <strong>Nombre Usuario</strong>
+                            <input class="form-control" type="text" id="nombre_usuario_crear">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group mb-3">
+                            <strong>Correo</strong>
+                            <input class="form-control" type="text" id="correo_crear">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group mb-3">
+                            <strong>Teléfono</strong>
+                            <input class="form-control" type="text" id="telefono_crear">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group mb-3">
+                            <strong>Bodega</strong>
+                            <select class="form-control" id="bodega_crear">
+                                <option value="">Seleccione</option>
+                                <option value="todos">Todos</option>
+                                <option value="P001">P001</option>
+                                <option value="P002">P002</option>
+                                <option value="P003">P003</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="form-group mb-3">
+                            <strong>Divisiones</strong>
+                            <select class="form-control" id="division_crear" multiple size="6">
+                                <option value="">Seleccione</option>
+                                <option value="0000">0000</option>
+                                <option value="0001">0001</option>
+                                <option value="0002">0002</option>
+                                <option value="0003">0003</option>
+                                <option value="0004">0004</option>
+                                <option value="0005">0005</option>
+                                <option value="0006">0006</option>
+                                <option value="0007">0007</option>
+                                <option value="0008">0008</option>
+                                <option value="0009">0009</option>
+                                <option value="0010">0010</option>
+                                <option value="0011">0011</option>
+                                <option value="0012">0012</option>
+                                <option value="0013">0013</option>
+                                <option value="0014">0014</option>
+                                <option value="0015">0015</option>
+                                <option value="0016">0016</option>
+                                <option value="0017">0017</option>
+                                <option value="0018">0018</option>
+                                <option value="0019">0019</option>
+                                <option value="0020">0020</option>
+                                <option value="0021">0021</option>
+                                <option value="0022">0022</option>
+                                <option value="0023">0023</option>
+                                <option value="0024">0024</option>
+                                <option value="0025">0025</option>
+                                <option value="0026">0026</option>
+                                <option value="0027">0027</option>
+                                <option value="0028">0028</option>
+                                <option value="0029">0029</option>
+                                <option value="0030">0030</option>
+                                <option value="0031">0031</option>
+                                <option value="0032">0032</option>
+                                <option value="0033">0033</option>
+                                <option value="0034">0034</option>
+                                <option value="0035">0035</option>
+                                <option value="0036">0036</option>
+                                <option value="0037">0037</option>
+                                <option value="0038">0038</option>
+                                <option value="0039">0039</option>
+                                <option value="0040">0040</option>
+                                <option value="0041">0041</option>
+                                <option value="0042">0042</option>
+                                <option value="0043">0043</option>
+                                <option value="0044">0044</option>
+                                <option value="0045">0045</option>
+                                <option value="0046">0046</option>
+                                <option value="0047">0047</option>
+                                <option value="0048">0048</option>
+                                <option value="0049">0049</option>
+                                <option value="0050">0050</option>
+                                <option value="0051">0051</option>
+                                <option value="0052">0052</option>
+                                <option value="0053">0053</option>
+                                <option value="0054">0054</option>
+                                <option value="0055">0055</option>
+                                <option value="0056">0056</option>
+                                <option value="0057">0057</option>
+                                <option value="0058">0058</option>
+                                <option value="0059">0059</option>
+                                <option value="0060">0060</option>
+                                <option value="0061">0061</option>
+                                <option value="0062">0062</option>
+                                <option value="0063">0063</option>
+                                <option value="0064">0064</option>
+                                <option value="0065">0065</option>
+                                <option value="0066">0066</option>
+                                <option value="0067">0067</option>
+                                <option value="0068">0068</option>
+                                <option value="0069">0069</option>
+                                <option value="0070">0070</option>
+                                <option value="0071">0071</option>
+                                <option value="0072">0072</option>
+                                <option value="0073">0073</option>
+                                <option value="0074">0074</option>
+                                <option value="0075">0075</option>
+                                <option value="0076">0076</option>
+                                <option value="0077">0077</option>
+                                <option value="0078">0078</option>
+                                <option value="0079">0079</option>
+                                <option value="0080">0080</option>
+                                <option value="0081">0081</option>
+                                <option value="0082">0082</option>
+                                <option value="0083">0083</option>
+                                <option value="0084">0084</option>
+                                <option value="0085">0085</option>
+                                <option value="0086">0086</option>
+                                <option value="0087">0087</option>
+                                <option value="0088">0088</option>
+                                <option value="0089">0089</option>
+                                <option value="0090">0090</option>
+                                <option value="0091">0091</option>
+                                <option value="0092">0092</option>
+                                <option value="0093">0093</option>
+                                <option value="0094">0094</option>
+                                <option value="0095">0095</option>
+                                <option value="0096">0096</option>
+                                <option value="0097">0097</option>
+                                <option value="0098">0098</option>
+                                <option value="0099">0099</option>
+                                <option value="0100">0100</option>
+                                <option value="0101">0101</option>
+                                <option value="0102">0102</option>
+                                <option value="0103">0103</option>
+                                <option value="0104">0104</option>
+                                <option value="0105">0105</option>
+                                <option value="0106">0106</option>
+                                <option value="0107">0107</option>
+                                <option value="0108">0108</option>
+                                <option value="0109">0109</option>
+                                <option value="0110">0110</option>
+                                <option value="0111">0111</option>
+                                <option value="0112">0112</option>
+                                <option value="0113">0113</option>
+                                <option value="0114">0114</option>
+                                <option value="0115">0115</option>
+                                <option value="0116">0116</option>
+                                <option value="0117">0117</option>
+                                <option value="0118">0118</option>
+                                <option value="0119">0119</option>
+                                <option value="0120">0120</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group mb-3">
+                            <strong>Nivel Permisos</strong>
+                            <select class="form-control" id="nivel_permisos_crear">
+                                <option value="">Seleccione</option>
+                                <option value="Super Admin Transporte">Super Admin Transporte</option>
+                                <option value="Auxiliar Despacho">Auxiliar Despacho</option>
+                                <option value="Super Admin Operaciones">Super Admin Operaciones</option>
+                                <option value="Auxiliar Almacen">Auxiliar Almacen</option>
+                                <option value="Auxiliar Recepciones">Auxiliar Recepciones</option>
+                                <option value="Analista Operaciones">Analista Operaciones</option>
+                                <option value="Super Admin TI">Super Admin TI</option>
+                                <!--<option value="Consulta">Consulta</option>-->
+                                <!--<option value="Cliente">Cliente</option>-->
+                                <!--<option value="Bulto">Bulto</option>-->
+                                <!--<option value="integraciones">integraciones</option>-->
+                                <!--<option value="inventario">inventario</option>-->
+                                <!--<option value="Despachos landfast">Despachos landfast</option>-->
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-12 mt-3">
+                    <div class="card">
+                        <div class="card-header bg-dark text-white">
+                            <strong><i class="fas fa-puzzle-piece me-2"></i>Módulos Permitidos</strong>
+                        </div>
+                        <div class="card-body" style="max-height: 400px; overflow-y: auto;">
+                           <div id="modulos_permitidos_crear">
+                            
+    <!-- OPERACIONES -->
+    <div class="mb-3">
+        <div class="form-check mb-2">
+            <input type="checkbox" class="form-check-input modulo-check-group" data-group="operaciones" id="group_operaciones">
+            <label class="form-check-label fw-bold text-primary" for="group_operaciones">
+                <i class="las la-cogs me-1"></i>Operaciones (Todos)
+            </label>
+        </div>
+        <div class="ms-4">
+            <!-- Inventarios -->
+            <div class="fw-bold text-secondary mb-1 mt-2"><i class="las la-shipping-fast"></i> Inventarios</div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="inventarios" class="form-check-input modulo-check operaciones" id="inventarios">
+                <label class="form-check-label" for="inventarios">Asignación de Toma</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="gestor_novedades_invent" class="form-check-input modulo-check operaciones" id="gestor_novedades_invent">
+                <label class="form-check-label" for="gestor_novedades_invent">Gestor de Novedades</label>
+            </div>
+            <!-- Mesa Packing -->
+            <div class="fw-bold text-secondary mb-1 mt-2"><i class="las la-box"></i> Mesa Packing</div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="verficar_bulto" class="form-check-input modulo-check operaciones" id="verficar_bulto">
+                <label class="form-check-label" for="verficar_bulto">Verificar Bulto</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="informe_bulto" class="form-check-input modulo-check operaciones" id="informe_bulto">
+                <label class="form-check-label" for="informe_bulto">Informe Bulto</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="reporte_error" class="form-check-input modulo-check operaciones" id="reporte_error">
+                <label class="form-check-label" for="reporte_error">Reporte Error</label>
+            </div>
+            <div class="fw-bold text-secondary mb-1 mt-2">
+                <i class="las la-shipping-fast"></i> Inventario
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="ingresa_toma" class="form-check-input modulo-check operaciones" id="ingresa_toma">
+                <label class="form-check-label" for="ingresa_toma">Ingresa Toma</label>
+            </div>
+            <!-- Pedidos y Solicitudes -->
+            <div class="fw-bold text-secondary mb-1 mt-2"><i class="las la-file-alt"></i> Pedidos y Solicitudes</div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="verificador" class="form-check-input modulo-check operaciones" id="verificador">
+                <label class="form-check-label" for="verificador">Verificador de Pedidos</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="ges_ciu" class="form-check-input modulo-check operaciones" id="ges_ciu">
+                <label class="form-check-label" for="ges_ciu">Gestor de Códigos Dane</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="orden_transporte" class="form-check-input modulo-check operaciones" id="orden_transporte">
+                <label class="form-check-label" for="orden_transporte">Ordenes de Transporte</label>
+            </div>
+            <!-- Recepción -->
+            <div class="fw-bold text-secondary mb-1 mt-2"><i class="las la-file-alt"></i> Recepción</div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="verificador_r" class="form-check-input modulo-check operaciones" id="verificador_r">
+                <label class="form-check-label" for="verificador_r">Verificador de Recepciones</label>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <!-- INTEGRACIONES -->
+    <div class="mb-3">
+        <div class="form-check mb-2">
+            <input type="checkbox" class="form-check-input modulo-check-group" data-group="integraciones" id="group_integraciones">
+            <label class="form-check-label fw-bold text-success" for="group_integraciones">
+                <i class="las la-box me-1"></i>Integraciones (Todos)
+            </label>
+        </div>
+        <div class="ms-4">
+            <!-- Cosmetika -->
+            <div class="fw-bold text-secondary mb-1 mt-2"><i class="las la-box"></i> Cosmetika</div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="integra_cosmetica" class="form-check-input modulo-check integraciones" id="integra_cosmetica">
+                <label class="form-check-label" for="integra_cosmetica">Recepciones</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="pedidos_internos" class="form-check-input modulo-check integraciones" id="pedidos_internos">
+                <label class="form-check-label" for="pedidos_internos">Pedidos Internos</label>
+            </div>
+            <!-- Percos -->
+            <div class="fw-bold text-secondary mb-1 mt-2"><i class="las la-box"></i> Percos</div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="pedidos_percos" class="form-check-input modulo-check integraciones" id="pedidos_percos">
+                <label class="form-check-label" for="pedidos_percos">Pedidos</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="recep_percos" class="form-check-input modulo-check integraciones" id="recep_percos">
+                <label class="form-check-label" for="recep_percos">Recepciones</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="movimi_percos" class="form-check-input modulo-check integraciones" id="movimi_percos">
+                <label class="form-check-label" for="movimi_percos">Movimientos</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="devolu_percos" class="form-check-input modulo-check integraciones" id="devolu_percos">
+                <label class="form-check-label" for="devolu_percos">Devoluciones</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="stock_percos" class="form-check-input modulo-check integraciones" id="stock_percos">
+                <label class="form-check-label" for="stock_percos">Stock</label>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <!-- TRANSPORTE -->
+    <div class="mb-3">
+        <div class="form-check mb-2">
+            <input type="checkbox" class="form-check-input modulo-check-group" data-group="transporte" id="group_transporte">
+            <label class="form-check-label fw-bold text-warning" for="group_transporte">
+                <i class="las la-truck me-1"></i>Transporte (Todos)
+            </label>
+        </div>
+        <div class="ms-4">
+            <!-- Integraciones -->
+            <div class="fw-bold text-secondary mb-1 mt-2"><i class="las la-plug"></i> Integraciones</div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="logitrack" class="form-check-input modulo-check transporte" id="logitrack">
+                <label class="form-check-label" for="logitrack">LogiTrack</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="solistica" class="form-check-input modulo-check transporte" id="solistica">
+                <label class="form-check-label" for="solistica">Solistica</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="landfast" class="form-check-input modulo-check transporte" id="landfast">
+                <label class="form-check-label" for="landfast">LandFast</label>
+            </div>
+            <!-- Pedidos -->
+            <div class="fw-bold text-secondary mb-1 mt-2"><i class="las la-box"></i> Pedidos</div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="listar_pedidos" class="form-check-input modulo-check transporte" id="listar_pedidos">
+                <label class="form-check-label" for="listar_pedidos">Pedidos Leidos</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="leer_bulto_varios" class="form-check-input modulo-check transporte" id="leer_bulto_varios">
+                <label class="form-check-label" for="leer_bulto_varios">Lectura Masiva</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="leer_bulto_solo" class="form-check-input modulo-check transporte" id="leer_bulto_solo">
+                <label class="form-check-label" for="leer_bulto_solo">Lectura Individual</label>
+            </div>
+            <!-- Crossdocking -->
+            <div class="fw-bold text-secondary mb-1 mt-2"><i class="las la-warehouse"></i> Crossdocking</div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="crossdocking_pedidos" class="form-check-input modulo-check transporte" id="crossdocking_pedidos">
+                <label class="form-check-label" for="crossdocking_pedidos">Cargue de pedidos</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="crossdocking_traslado" class="form-check-input modulo-check transporte" id="crossdocking_traslado">
+                <label class="form-check-label" for="crossdocking_traslado">Traslado a CEDI</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="crossdocking_recepcion" class="form-check-input modulo-check transporte" id="crossdocking_recepcion">
+                <label class="form-check-label" for="crossdocking_recepcion">Recepción</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="crossdocking_expedir" class="form-check-input modulo-check transporte" id="crossdocking_expedir">
+                <label class="form-check-label" for="crossdocking_expedir">Expedición de pedidos</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="crossdocking_report" class="form-check-input modulo-check transporte" id="crossdocking_report">
+                <label class="form-check-label" for="crossdocking_report">Informe de seguimiento</label>
+            </div>
+            <!-- Pendiente -->
+            <div class="fw-bold text-secondary mb-1 mt-2"><i class="las la-clock"></i> Pendiente</div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="cambio_agencia" class="form-check-input modulo-check transporte" id="cambio_agencia">
+                <label class="form-check-label" for="cambio_agencia">Cambio de Agencia</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="unificar_remesa" class="form-check-input modulo-check transporte" id="unificar_remesa">
+                <label class="form-check-label" for="unificar_remesa">Unificar Remesa</label>
+            </div>
+            <div class="form-check ms-3">
+                <input type="checkbox" value="gestor_rutas" class="form-check-input modulo-check transporte" id="gestor_rutas">
+                <label class="form-check-label" for="gestor_rutas">Rutas</label>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <!-- ADMINISTRACION TI -->
+    <div class="mb-3">
+        <div class="form-check mb-2">
+            <input type="checkbox" class="form-check-input modulo-check-group" data-group="administracion_ti" id="group_admin_ti">
+            <label class="form-check-label fw-bold text-info" for="group_admin_ti">
+                <i class="fas fa-tools me-1"></i>Administración TI
+            </label>
+        </div>
+        <div class="ms-4">
+            <div class="form-check mb-1">
+                <input type="checkbox" value="gestor_usuarios" class="form-check-input modulo-check administracion_ti" id="gestor_usuarios">
+                <label class="form-check-label" for="gestor_usuarios">Gestor Usuarios</label>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <!-- CODIGO QR -->
+    <div class="mb-3">
+        <div class="form-check mb-2">
+            <input type="checkbox" class="form-check-input modulo-check-group" data-group="codigo_qr" id="group_qr">
+            <label class="form-check-label fw-bold text-secondary" for="group_qr">
+                <i class="fas fa-qrcode me-1"></i>QR Calidad
+            </label>
+        </div>
+        <div class="ms-4">
+            <div class="form-check mb-1">
+                <input type="checkbox" value="estados_calidad" class="form-check-input modulo-check codigo_qr" id="estados_calidad">
+                <label class="form-check-label" for="estados_calidad">Estados de Calidad</label>
+            </div>
+            <div class="form-check mb-1">
+                <input type="checkbox" value="tipos_productos" class="form-check-input modulo-check codigo_qr" id="tipos_productos">
+                <label class="form-check-label" for="tipos_productos">Calificación de Productos</label>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <!-- MONITORES -->
+    <div class="mb-3">
+        <div class="form-check mb-2">
+            <input type="checkbox" class="form-check-input modulo-check-group" data-group="monitores" id="group_monitores">
+            <label class="form-check-label fw-bold text-dark" for="group_monitores">
+                <i class="las la-desktop me-1"></i>Monitores
+            </label>
+        </div>
+        <div class="ms-4">
+            <div class="form-check mb-1">
+                <input type="checkbox" value="monitor3d_alsacia" class="form-check-input modulo-check monitores" id="monitor3d_alsacia">
+                <label class="form-check-label" for="monitor3d_alsacia">Monitor Alsacia</label>
+            </div>
+            <div class="form-check mb-1">
+                <input type="checkbox" value="monitor3d_celta" class="form-check-input modulo-check monitores" id="monitor3d_celta">
+                <label class="form-check-label" for="monitor3d_celta">Monitor Celta</label>
+            </div>
+            <div class="form-check mb-1">
+                <input type="checkbox" value="monitor3d_intexzona" class="form-check-input modulo-check monitores" id="monitor3d_intexzona">
+             <label class="form-check-label" for="monitor3d_intexzona">Monitor Intexzona</label>
+            </div>
+            <div class="form-check mb-1">
+            <input type="checkbox" value="monitor3d_cartagena" class="form-check-input modulo-check monitores" id="monitor3d_cartagena">
+            <label class="form-check-label" for="monitor3d_cartagena">Monitor Cartagena</label>
+        </div>
+        </div>
+    </div>
+</div> <!-- <-- cierre de card-body -->
+</div> <!-- <-- cierre de card -->
+</div> <!-- <-- cierre de col-md-12 mt-3 -->
+
+<!-- Aquí van los botones, fuera del área con scroll -->
+<div class="modal-footer bg-light">
+    <button type="button" class="btn btn-secondary" data-dismiss="modal">
+        <i class="fas fa-times me-2"></i>Cerrar
+    </button>
+    <button type="submit" class="btn btn-dark" onclick="crear_usuario()">
+        <i class="fas fa-save me-2"></i>Crear
+    </button>
+</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+</div>

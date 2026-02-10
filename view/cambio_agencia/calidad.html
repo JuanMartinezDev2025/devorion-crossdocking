@@ -1,0 +1,84 @@
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-lg-12 mb-3">
+            <div class="d-flex align-items-center justify-content-between welcome-content">
+                <div class="navbar-breadcrumb">
+                    <h4 class="mb-0"><i class="las la-shipping-fast"></i> Cambio de opciones en error de recepciones</h4>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-12">
+            <div class="card">
+                <div class="card-body">
+                    <div id="result"></div>
+                    <div class="row">
+
+                        <div class="col-md-2">
+                            <div class="form-group">
+                                <strong>Recepcion</strong>
+                                <input type="number" class="form-control" id="recepcion">
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-2">
+                            <div class="form-group">
+                                <strong>Linea</strong>
+                                <input type="number" class="form-control" id="linea">
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-2" id="dlote">
+                            <div class="form-group">
+                                <strong>Lote</strong>
+                                <input type="text" class="form-control" id="lote">
+                            </div>
+                        </div>
+                        <div class="col-md-2" id="dcanti">
+                            <div class="form-group">
+                                <strong>Cantidad</strong>
+                                <input type="number" class="form-control" id="cantidad">
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <div class="form-group">
+                                <strong>Proceso</strong>
+                                <select id="tipo_proceso" class="form-control">
+                                    <option value="1">Cambio de lote</option>
+                                    <option value="2">Lotes adicionales</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4 p-4">
+                            <div class="form-group">
+                                <button class="btn btn-primary" onclick="consul_recepcion()">Enviar Datos</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<script src="js/cambio_agencia/cambio_agencia.js"></script>
+<script>
+$(document).ready(function(){ 
+    document.getElementById("dcanti").style.display = "none"; 
+    $('#tipo_proceso').change(function(){
+        $e = $('#tipo_proceso').val();
+        if($e == 1){
+            document.getElementById("dcanti").style.display = "none"; 
+            document.getElementById("dlote").style.display = "block";
+        }
+        if($e == 2){
+            document.getElementById("dcanti").style.display = "block"; 
+            document.getElementById("dlote").style.display = "block";
+        }
+     });
+    
+})
+</script>
